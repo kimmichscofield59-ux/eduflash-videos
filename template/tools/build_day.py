@@ -13,7 +13,7 @@ os.makedirs(os.path.join(pub, 'day'), exist_ok=True)
 video = json.load(open(os.path.join(jour, 'video.json')))
 narr = json.load(open(os.path.join(jour, 'narration.json')))
 FPS = 30
-TAIL = 0.45  # fin de vidéo (< 0,5 s de silence)
+TAIL = 0.35  # fin de vidéo (< 0,5 s de silence)
 GAP = 0.12
 
 def norm(w):
