@@ -1,0 +1,120 @@
+{
+  "kicker": "TERMINALE SM/SE · MATHS · M1",
+  "cours": {
+    "parts": [
+      {"label": "Accroche", "scenes": ["hook", "title"]},
+      {"label": "Les bases", "scenes": ["usuelles", "fi"]},
+      {"label": "Méthodes", "scenes": ["m1", "m2", "m3"]},
+      {"label": "Continuité", "scenes": ["continuite", "tvi"]},
+      {"label": "À suivre", "scenes": ["outro"]}
+    ],
+    "vertical": ["c01", "c02", "c04", "c05", "c06", "c07", "c08", "c09", "c15"],
+    "scenes": [
+      {"id": "hook", "type": "hook", "items": [
+        {"tex": "\\dfrac{0}{0}", "at": "c01:0", "x": -0.26, "y": -0.12, "rot": -8},
+        {"tex": "\\infty-\\infty", "at": "c01:infini", "x": 0.24, "y": -0.16, "rot": 6},
+        {"text": "AU BAC, ÇA COÛTE DES POINTS !", "at": "c01:bac", "y": 0.2, "shake": true}
+      ], "counter": {"from": 20, "to": 14, "suffix": " / 20", "at": "c01:perdre"}},
+      {"id": "title", "type": "title", "at": "c02", "kicker": "TERMINALE SM/SE · MATHS", "title": "Limites et continuité",
+       "subtitle": "Lever les formes indéterminées, puis la continuité"},
+      {"id": "usuelles", "type": "cards", "heading": "Les limites de base", "at": "c03", "items": [
+        {"title": "Carré", "tex": "\\lim_{x\\to+\\infty} x^2=+\\infty", "at": "c03:carré"},
+        {"title": "Inverse", "tex": "\\lim_{x\\to+\\infty} \\dfrac{1}{x}=0", "at": "c03:sur"},
+        {"title": "Nombre positif sur 0⁺", "tex": "\\dfrac{a}{0^+}=+\\infty\\ (a>0)", "at": "c03b:0"}
+      ]},
+      {"id": "fi", "type": "cards", "heading": "Les 4 formes indéterminées", "at": "c04", "cols": 4, "items": [
+        {"tex": "\\infty-\\infty", "at": "c04:infini"},
+        {"tex": "0\\times\\infty", "at": "c04:fois"},
+        {"tex": "\\dfrac{\\infty}{\\infty}", "at": "c04:sur"},
+        {"tex": "\\dfrac{0}{0}", "at": "c04:zéro:2"}
+      ], "stamp": {"text": "On transforme l'expression !", "at": "c05:transforme"}},
+      {"id": "m1", "type": "steps", "heading": "Méthode 1 · en ±∞ : termes de plus haut degré", "at": "c06", "steps": [
+        {"tex": "\\lim_{x\\to+\\infty}\\dfrac{2x^2+x}{x^2-3}", "at": "c07:0"},
+        {"tex": "=\\lim_{x\\to+\\infty}\\dfrac{2x^2}{x^2}", "at": "c07:quotient"},
+        {"tex": "=2", "at": "c07:donne", "box": true}
+      ]},
+      {"id": "m2", "type": "steps", "heading": "Méthode 2 · « 0/0 » en a : factoriser par (x − a)", "at": "c08", "steps": [
+        {"tex": "\\lim_{x\\to2}\\dfrac{x^2-4}{x-2}\\quad\\left(\\tfrac{0}{0}\\right)", "at": "c08:zéro"},
+        {"tex": "\\dfrac{(x-2)(x+2)}{x-2}=x+2", "at": "c09:devient"},
+        {"tex": "\\lim_{x\\to2}(x+2)=4", "at": "c09:limite", "box": true}
+      ]},
+      {"id": "m3", "type": "steps", "heading": "Méthode 3 · une racine : l'expression conjuguée", "at": "c10", "steps": [
+        {"tex": "\\dfrac{\\sqrt{x+1}-1}{x}", "at": "c10b:0"},
+        {"tex": "=\\dfrac{(x+1)-1}{x\\left(\\sqrt{x+1}+1\\right)}=\\dfrac{1}{\\sqrt{x+1}+1}", "at": "c10b:conjugué"},
+        {"tex": "\\lim_{x\\to0}\\dfrac{\\sqrt{x+1}-1}{x}=\\dfrac{1}{2}", "at": "c10b:limite", "box": true}
+      ]},
+      {"id": "continuite", "type": "graph", "heading": "Continuité en a", "at": "c11",
+       "formula": {"tex": "\\lim_{x\\to a} f(x)=f(a)", "at": "c11:limite"},
+       "view": {"xmin": -3, "xmax": 3, "ymin": -2, "ymax": 3},
+       "curves": [{"fn": "0.25*x**3-0.6*x+0.8", "at": "c12:0", "draw": 2.6, "color": "cyan"}],
+       "points": [{"x": 1, "fn": "0.25*x**3-0.6*x+0.8", "label": "(a ; f(a))", "at": "c11:égale"}],
+       "chips": [
+         {"text": "Polynômes", "at": "c12b:polynômes"},
+         {"text": "Fonctions rationnelles", "at": "c12b:rationnelles"},
+         {"text": "Racine carrée", "at": "c12b:racine"}
+       ], "note": {"text": "sans lever le crayon ✏️", "at": "c12:sans"}},
+      {"id": "tvi", "type": "graph", "heading": "Théorème des valeurs intermédiaires", "at": "c13",
+       "formula": {"lines": ["f\\ \\text{continue et strictement monotone}", "\\text{sur } [a\\,;b] \\text{ et } f(a)\\cdot f(b)<0"], "tex": "", "at": "c13:continue"},
+       "view": {"xmin": -0.5, "xmax": 3.5, "ymin": -2.2, "ymax": 2.6},
+       "curves": [{"fn": "0.35*(x-1.6)**3+0.55*(x-1.6)", "from": 0.2, "to": 3.0, "at": "c13:0", "draw": 2.4, "color": "cyan"}],
+       "points": [
+         {"x": 0.2, "fn": "0.35*(x-1.6)**3+0.55*(x-1.6)", "label": "f(a) < 0", "at": "c13:f:2", "color": "pink"},
+         {"x": 3.0, "fn": "0.35*(x-1.6)**3+0.55*(x-1.6)", "label": "f(b) > 0", "at": "c13:signes", "color": "yellow"},
+         {"x": 1.6, "y": 0, "label": "α unique", "at": "c14:unique", "color": "green", "big": true}
+       ],
+       "note": {"text": "f(x) = 0 a une unique solution α", "at": "c14:équation"}},
+      {"id": "outro", "type": "outro", "at": "c15", "next": "CE SOIR · 19 h 00", "nextTitle": "Exercice corrigé type bac",
+       "nextSub": "Limites et continuité", "subscribeAt": "c15:abonne"}
+    ]
+  },
+  "exercice": {
+    "parts": [
+      {"label": "Accroche", "scenes": ["hook"]},
+      {"label": "Énoncé", "scenes": ["enonce"]},
+      {"label": "Question 1", "scenes": ["q1"]},
+      {"label": "Question 2", "scenes": ["q2"]},
+      {"label": "Question 3", "scenes": ["q3", "q3b"]},
+      {"label": "À suivre", "scenes": ["outro"]}
+    ],
+    "vertical": ["e01", "e02", "e03", "e04", "e05", "e06", "e11"],
+    "scenes": [
+      {"id": "hook", "type": "hook", "items": [
+        {"text": "EXERCICE TYPE BAC", "at": "e01:0", "y": -0.22},
+        {"text": "PRESQUE CHAQUE ANNÉE…", "at": "e01:presque", "y": 0.0, "shake": true},
+        {"text": "BLOQUÉ À LA Q1 ?", "at": "e01:beaucoup", "y": 0.22, "shake": true, "color": "pink"}
+      ], "counter": {"from": 1, "to": 1, "prefix": "Question ", "at": "e01:question"}},
+      {"id": "enonce", "type": "statement", "heading": "Énoncé", "at": "e02", "lines": [
+        {"tex": "f(x)=\\dfrac{2x^2-3x+1}{x-1}\\quad (x\\neq1)", "at": "e02:f:2"},
+        {"tex": "h(x)=x^3+x-1", "at": "e02:h"},
+        {"text": "1) Limite de f en 1   2) Prolongement par continuité   3) Montrer que h(x) = 0 a une unique solution α dans ]0 ; 1[", "at": "e02:h", "small": true}
+      ]},
+      {"id": "q1", "type": "steps", "heading": "Question 1 · limite de f en 1", "at": "e03", "steps": [
+        {"tex": "\\lim_{x\\to1}f(x)\\ :\\ \\dfrac{0}{0}\\ \\text{(F.I.)}", "at": "e03:zéro"},
+        {"tex": "2x^2-3x+1=(2x-1)(x-1)", "at": "e04:factorise"},
+        {"tex": "f(x)=\\dfrac{(2x-1)(x-1)}{x-1}=2x-1", "at": "e05:0"},
+        {"tex": "\\lim_{x\\to1}f(x)=2\\times1-1=1", "at": "e05:limite", "box": true}
+      ]},
+      {"id": "q2", "type": "graph", "heading": "Question 2 · prolongement par continuité", "at": "e06",
+       "formula": {"tex": "\\text{On pose } f(1)=1", "at": "e06:posant"},
+       "view": {"xmin": -1, "xmax": 3, "ymin": -2, "ymax": 4},
+       "curves": [{"fn": "2*x-1", "from": -0.6, "to": 2.4, "at": "e06:0", "draw": 1.6, "color": "cyan"}],
+       "points": [{"x": 1, "y": 1, "label": "(1 ; 1)", "at": "e06:0", "hole": true, "fillAt": "e06:posant", "color": "yellow"}],
+       "note": {"text": "le « trou » est bouché ✔", "at": "e06:posant"}},
+      {"id": "q3", "type": "graph", "heading": "Question 3 · h(x) = 0 sur [0 ; 1]", "at": "e07",
+       "formula": {"lines": ["h \\text{ continue et}", "\\text{strictement croissante sur } [0\\,;1]"], "tex": "", "at": "e08:0"},
+       "view": {"xmin": -0.3, "xmax": 1.3, "ymin": -1.5, "ymax": 1.5},
+       "curves": [{"fn": "x**3+x-1", "from": 0, "to": 1.15, "at": "e07:0", "draw": 2.2, "color": "cyan"}],
+       "points": [
+         {"x": 0, "fn": "x**3+x-1", "label": "h(0) = −1", "at": "e08:zéro", "color": "pink"},
+         {"x": 1, "fn": "x**3+x-1", "label": "h(1) = 1", "at": "e08:vaut:2", "color": "yellow"},
+         {"x": 0.6823, "y": 0, "label": "α unique (TVI)", "at": "e09:existe", "color": "green", "big": true}
+       ]},
+      {"id": "q3b", "type": "steps", "heading": "Question 3 · encadrer α", "at": "e10", "steps": [
+        {"tex": "h(0{,}5)=0{,}125+0{,}5-1=-0{,}375<0", "at": "e10:0"},
+        {"tex": "h(0{,}5)<0<h(1)\\ \\Rightarrow\\ \\alpha\\in\\,]0{,}5\\,;\\,1[", "at": "e10:alpha", "box": true}
+      ]},
+      {"id": "outro", "type": "outro", "at": "e11", "next": "DEMAIN · 7 h 00", "nextTitle": "Cinématique du point",
+       "nextSub": "Physique-chimie · PC1", "subscribeAt": "e11:abonne"}
+    ]
+  }
+}

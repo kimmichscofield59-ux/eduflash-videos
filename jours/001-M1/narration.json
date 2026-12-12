@@ -1,0 +1,156 @@
+{
+ "day": 1,
+ "date": "2026-12-13",
+ "code": "M1",
+ "chapter": "Limites et continuité",
+ "serie": "SM/SE",
+ "cours": [
+  {
+   "id": "c01",
+   "scene": "hook",
+   "text": "Zéro sur zéro, infini moins infini : au bac, ces formes indéterminées font perdre des points à beaucoup d'élèves."
+  },
+  {
+   "id": "c02",
+   "scene": "hook",
+   "text": "Aujourd'hui, je te donne la méthode pour les lever, puis on attaque la continuité."
+  },
+  {
+   "id": "c03",
+   "scene": "usuelles",
+   "text": "Commençons par les bases. Quand x tend vers plus l'infini, x carré tend vers plus l'infini, et un sur x tend vers zéro."
+  },
+  {
+   "id": "c03b",
+   "scene": "usuelles",
+   "text": "Et un nombre positif divisé par zéro plus donne plus l'infini."
+  },
+  {
+   "id": "c04",
+   "scene": "fi",
+   "text": "Il existe quatre formes indéterminées : infini moins infini, zéro fois infini, infini sur infini, et zéro sur zéro."
+  },
+  {
+   "id": "c05",
+   "scene": "fi",
+   "text": "Dans ces cas, on ne conclut pas : on transforme l'expression."
+  },
+  {
+   "id": "c06",
+   "scene": "m1",
+   "text": "Première méthode : en plus l'infini, pour un polynôme ou une fraction rationnelle, on garde les termes de plus haut degré."
+  },
+  {
+   "id": "c07",
+   "scene": "m1",
+   "text": "Par exemple, deux x carré plus x, sur x carré moins trois. Le quotient des termes dominants donne deux."
+  },
+  {
+   "id": "c08",
+   "scene": "m2",
+   "text": "Deuxième méthode : pour zéro sur zéro en a, on factorise par x moins a, puis on simplifie."
+  },
+  {
+   "id": "c09",
+   "scene": "m2",
+   "text": "Ainsi, x carré moins quatre, sur x moins deux, devient x plus deux. En deux, la limite vaut quatre."
+  },
+  {
+   "id": "c10",
+   "scene": "m3",
+   "text": "Troisième méthode : avec une racine carrée, on multiplie par l'expression conjuguée."
+  },
+  {
+   "id": "c10b",
+   "scene": "m3",
+   "text": "Par exemple, racine de x plus un, moins un, le tout sur x. Avec le conjugué, la limite en zéro vaut un demi."
+  },
+  {
+   "id": "c11",
+   "scene": "continuite",
+   "text": "Passons à la continuité. f est continue en a si la limite de f en a est égale à f de a."
+  },
+  {
+   "id": "c12",
+   "scene": "continuite",
+   "text": "Graphiquement, la courbe se trace sans lever le crayon."
+  },
+  {
+   "id": "c12b",
+   "scene": "continuite",
+   "text": "Les fonctions polynômes, rationnelles et racine carrée sont continues sur leur ensemble de définition."
+  },
+  {
+   "id": "c13",
+   "scene": "tvi",
+   "text": "Le théorème des valeurs intermédiaires : si f est continue et strictement monotone sur a b, et si f de a et f de b sont de signes contraires,"
+  },
+  {
+   "id": "c14",
+   "scene": "tvi",
+   "text": "alors l'équation f de x égale zéro admet une unique solution dans cet intervalle."
+  },
+  {
+   "id": "c15",
+   "scene": "outro",
+   "text": "Ce soir à dix-neuf heures, on applique tout ça dans un exercice corrigé type bac. Abonne-toi pour ne rien rater !"
+  }
+ ],
+ "exercice": [
+  {
+   "id": "e01",
+   "scene": "hook",
+   "text": "Cet exercice tombe presque chaque année au bac, et beaucoup bloquent dès la question un."
+  },
+  {
+   "id": "e02",
+   "scene": "enonce",
+   "text": "Soit la fonction f définie par : f de x égale deux x carré moins trois x plus un, le tout sur x moins un. Et soit h de x égale x cube plus x moins un."
+  },
+  {
+   "id": "e03",
+   "scene": "q1",
+   "text": "Question un : la limite de f en un. On obtient zéro sur zéro, c'est une forme indéterminée."
+  },
+  {
+   "id": "e04",
+   "scene": "q1",
+   "text": "Un annule le numérateur, donc on factorise : deux x moins un, multiplié par x moins un."
+  },
+  {
+   "id": "e05",
+   "scene": "q1",
+   "text": "On simplifie : f de x égale deux x moins un. La limite en un vaut donc un."
+  },
+  {
+   "id": "e06",
+   "scene": "q2",
+   "text": "Question deux : f est prolongeable par continuité en un, en posant f de un égale un."
+  },
+  {
+   "id": "e07",
+   "scene": "q3",
+   "text": "Question trois : montrer que h de x égale zéro admet une unique solution alpha entre zéro et un."
+  },
+  {
+   "id": "e08",
+   "scene": "q3",
+   "text": "h est continue et strictement croissante sur zéro un. Or h de zéro vaut moins un, et h de un vaut un."
+  },
+  {
+   "id": "e09",
+   "scene": "q3",
+   "text": "D'après le théorème des valeurs intermédiaires, alpha existe et est unique."
+  },
+  {
+   "id": "e10",
+   "scene": "q3b",
+   "text": "Et comme h de zéro virgule cinq vaut moins zéro virgule trois sept cinq, alpha est entre zéro virgule cinq et un."
+  },
+  {
+   "id": "e11",
+   "scene": "outro",
+   "text": "Demain à sept heures, cours de physique-chimie : la cinématique du point. Abonne-toi et active la cloche !"
+  }
+ ]
+}

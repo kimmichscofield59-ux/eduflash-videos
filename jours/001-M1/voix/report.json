@@ -1,0 +1,263 @@
+[
+ {
+  "id": "c01",
+  "whisper": "0 sur 0, infini moins infini. Au bac, ces formes indéterminées font perdre des points à beaucoup d 'élèves.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.09,
+  "dur": 6.26,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c02",
+  "whisper": "Aujourd 'hui, je te donne la méthode pour les lever, puis on attaque la continuité.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 4.07,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c03",
+  "whisper": "Commençons par les bases. Quand x tend vers plus l 'infini, x carré tend vers plus l 'infini, et 1 sur x tend vers 0.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 6.84,
+  "tail_energy_ratio": 0.002
+ },
+ {
+  "id": "c03b",
+  "whisper": "et un nombre positif divisé par 0 plus donne plus l 'infini.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.09,
+  "dur": 4.14,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "c04",
+  "whisper": "Il existe quatre formes indéterminées. Infini moins infini, zéro fois infini, infini sur infini, et zéro sur zéro.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 7.76,
+  "tail_energy_ratio": 0.005
+ },
+ {
+  "id": "c05",
+  "whisper": "Dans ces cas, on ne conclut pas, on transforme l 'expression.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.08,
+  "dur": 3.2,
+  "tail_energy_ratio": 0.008
+ },
+ {
+  "id": "c06",
+  "whisper": "Première méthode, en plus l 'infini, pour un polynôme ou une fraction rationnelle, on garde les termes de plus haut degré.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.08,
+  "dur": 6.33,
+  "tail_energy_ratio": 0.002
+ },
+ {
+  "id": "c07",
+  "whisper": "Par exemple, 2 fois carré plus x sur x carré moins 3. Le quotient des termes dominants donne 2.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.1,
+  "dur": 6.66,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "c08",
+  "whisper": "Deuxième méthode, pour 0 sur 0 en a, on factorise par x moins a, puis on simplifie.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 5.43,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c09",
+  "whisper": "Ainsi, x² -4 sur x -2 devient x plus 2. En 2, la limite vaut 4.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.15,
+  "dur": 6.25,
+  "tail_energy_ratio": 0.005
+ },
+ {
+  "id": "c10",
+  "whisper": "Troisième méthode, avec une racine carrée, on multiplie par l 'expression conjuguée.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.09,
+  "dur": 4.47,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c10b",
+  "whisper": "Par exemple, racine de x plus 1, moins 1, le tout sur x. Avec le conjugué, la limite en zéro vaut un demi.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 7.09,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "c11",
+  "whisper": "Passons à la continuité. F est continu en A si la limite de F en A est égale à F de A.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 6.22,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c12",
+  "whisper": "Graphiquement, la courbe se trace sans lever le crayon.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.09,
+  "dur": 2.98,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c12b",
+  "whisper": "Les fonctions polynôme, rationnelle et racine carré sont continues sur leur ensemble de définitions.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.1,
+  "dur": 5.63,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "c13",
+  "whisper": "Le théorème des valeurs intermédiaires, si f est continu et strictement monotone sur a, b, et si f de a et f de b sont de signes contraires,",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.16,
+  "dur": 8.91,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c14",
+  "whisper": "alors l 'équation f de x égale 0 admet une unique solution dans cet intervalle.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 5.25,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c15",
+  "whisper": "Ce soir à 19h, on applique tout ça dans un exercice corrigé type BAC. Abonne -toi pour ne rien rater.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.13,
+  "dur": 5.77,
+  "tail_energy_ratio": 0.002
+ },
+ {
+  "id": "e01",
+  "whisper": "Cet exercice tombe presque chaque année au BAC et beaucoup bloquent dès la question 1.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 4.58,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e02",
+  "whisper": "soit la fonction f définie par f de x égale 2x² moins 3x plus 1, le tout sur x moins 1, et soit h de x égale x cube plus x moins 1.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.16,
+  "dur": 11.85,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e03",
+  "whisper": "Question 1. La limite de f en 1. On obtient 0 sur 0. C 'est une forme indéterminée.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 5.46,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e04",
+  "whisper": "1 annule le numérateur, donc on factorise 2 fois moins 1 multiplié par x moins 1.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 5.94,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e05",
+  "whisper": "On simplifie. f de x égale 2x moins 1. La limite en 1 vaut donc 1.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.16,
+  "dur": 5.14,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "e06",
+  "whisper": "Question 2. F est prolongeable par continuité en 1, en posant F de UN égale UN.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 6.16,
+  "tail_energy_ratio": 0.002
+ },
+ {
+  "id": "e07",
+  "whisper": "Question 3. Montrez que h de x égale 0 admet une unique solution alpha entre 0 et 1.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.13,
+  "dur": 6.86,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e08",
+  "whisper": "h est continue et strictement croissante sur 0 ,1. Or, h de 0 vaut moins 1, et h de 1 vaut 1.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.15,
+  "dur": 7.05,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e09",
+  "whisper": "D 'après le théorème des valeurs intermédiaires, alpha existe et est unique.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.15,
+  "dur": 4.39,
+  "tail_energy_ratio": 0.002
+ },
+ {
+  "id": "e10",
+  "whisper": "Et comme h de 0 ,5 vaut moins 0 ,375, alpha est entre 0 ,5 et 1.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.14,
+  "dur": 6.97,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "e11",
+  "whisper": "Demain à 7 heures, cours de physique chimie, la cinématique du point. Abonne -toi et active la cloche.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 5.12,
+  "tail_energy_ratio": 0.0
+ }
+]

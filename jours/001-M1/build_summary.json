@@ -1,0 +1,102 @@
+{
+ "cours-h": {
+  "duration": 105.75,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Les bases",
+    "start": 10.51
+   },
+   {
+    "label": "Méthodes",
+    "start": 32.93
+   },
+   {
+    "label": "Continuité",
+    "start": 69.88
+   },
+   {
+    "label": "À suivre",
+    "start": 99.47
+   }
+  ]
+ },
+ "cours-v": {
+  "duration": 53.14,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Les bases",
+    "start": 10.51
+   },
+   {
+    "label": "Méthodes",
+    "start": 21.71
+   },
+   {
+    "label": "À suivre",
+    "start": 46.86
+   }
+  ]
+ },
+ "exercice-h": {
+  "duration": 71.17,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Énoncé",
+    "start": 4.64
+   },
+   {
+    "label": "Question 1",
+    "start": 16.61
+   },
+   {
+    "label": "Question 2",
+    "start": 33.51
+   },
+   {
+    "label": "Question 3",
+    "start": 39.79
+   },
+   {
+    "label": "À suivre",
+    "start": 65.54
+   }
+  ]
+ },
+ "exercice-v": {
+  "duration": 45.42,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Énoncé",
+    "start": 4.64
+   },
+   {
+    "label": "Question 1",
+    "start": 16.61
+   },
+   {
+    "label": "Question 2",
+    "start": 33.51
+   },
+   {
+    "label": "À suivre",
+    "start": 39.79
+   }
+  ]
+ }
+}
