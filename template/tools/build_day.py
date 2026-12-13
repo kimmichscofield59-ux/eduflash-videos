@@ -13,7 +13,7 @@ os.makedirs(os.path.join(pub, 'day'), exist_ok=True)
 video = json.load(open(os.path.join(jour, 'video.json')))
 narr = json.load(open(os.path.join(jour, 'narration.json')))
 FPS = 30
-TAIL = 0.35  # fin de vidéo (< 0,5 s de silence)
+TAIL = 0.25  # fin de vidéo (< 0,5 s de silence, fondu 60 ms inclus)
 GAP = 0.12
 
 def norm(w):
@@ -106,7 +106,8 @@ def build(part, fmt):
                 for k, v in list(obj.items()):
                     if k in ('at', 'fillAt', 'subscribeAt') and isinstance(v, str):
                         tt = res(v, None)
-                        obj[k] = round(tt, 3) if tt is not None else out['start']
+                        # phrase absente (version 9:16) : l'élément n'est pas affiché (jamais d'élément sans sa narration)
+                        obj[k] = round(tt, 3) if tt is not None else (out['start'] if k == 'at' and obj is out else 1e6)
                     elif isinstance(v, (dict, list)):
                         fix(v)
             elif isinstance(obj, list):

@@ -1,0 +1,496 @@
+{
+  "kicker": "TERMINALE SM/SE · PHYSIQUE-CHIMIE · PC1",
+  "cours": {
+    "parts": [
+      {
+        "label": "Accroche",
+        "scenes": [
+          "hook",
+          "title"
+        ]
+      },
+      {
+        "label": "Position & vitesse",
+        "scenes": [
+          "repere",
+          "vitesse"
+        ]
+      },
+      {
+        "label": "Accélération",
+        "scenes": [
+          "acceleration"
+        ]
+      },
+      {
+        "label": "Mouvements",
+        "scenes": [
+          "mouvements",
+          "relation"
+        ]
+      },
+      {
+        "label": "Accéléré ou retardé",
+        "scenes": [
+          "nature"
+        ]
+      },
+      {
+        "label": "À suivre",
+        "scenes": [
+          "outro"
+        ]
+      }
+    ],
+    "vertical": [
+      "c01",
+      "c02",
+      "c05",
+      "c07",
+      "c09",
+      "c10",
+      "c11",
+      "c13",
+      "c14",
+      "c15"
+    ],
+    "scenes": [
+      {
+        "id": "hook",
+        "type": "hook",
+        "items": [
+          {
+            "tex": "\\vec{v}",
+            "at": "c01:0",
+            "x": -0.26,
+            "y": -0.14,
+            "rot": -8
+          },
+          {
+            "tex": "\\vec{a}",
+            "at": "c01:accélération",
+            "x": 0.26,
+            "y": -0.16,
+            "rot": 7,
+            "color": "cyan"
+          },
+          {
+            "text": "TU CONFONDS TOUT ?",
+            "at": "c01:confondent",
+            "y": 0.08,
+            "shake": true,
+            "color": "pink"
+          },
+          {
+            "text": "AU BAC, ÇA COÛTE DES POINTS !",
+            "at": "c01:perdent",
+            "y": 0.25,
+            "shake": true
+          }
+        ],
+        "counter": {
+          "from": 20,
+          "to": 13,
+          "suffix": " / 20",
+          "at": "c01:points"
+        }
+      },
+      {
+        "id": "title",
+        "type": "title",
+        "at": "c02",
+        "kicker": "TERMINALE SM/SE · PHYSIQUE-CHIMIE",
+        "title": "Cinématique du point",
+        "subtitle": "Position, vitesse, accélération et les 3 mouvements clés"
+      },
+      {
+        "id": "repere",
+        "type": "statement",
+        "heading": "Position et équations horaires",
+        "at": "c03",
+        "lines": [
+          {
+            "tex": "\\overrightarrow{OM}=x(t)\\,\\vec{i}+y(t)\\,\\vec{j}+z(t)\\,\\vec{k}",
+            "at": "c03:vecteur"
+          },
+          {
+            "tex": "x(t),\\ y(t),\\ z(t)\\ :\\ \\text{équations horaires}",
+            "at": "c04:0"
+          },
+          {
+            "tex": "\\text{On élimine } t\\ \\Rightarrow\\ \\text{équation de la trajectoire}",
+            "at": "c04:éliminant"
+          }
+        ]
+      },
+      {
+        "id": "vitesse",
+        "type": "steps",
+        "heading": "Le vecteur vitesse",
+        "at": "c05",
+        "steps": [
+          {
+            "tex": "\\vec{v}=\\dfrac{d\\overrightarrow{OM}}{dt}",
+            "at": "c05:0"
+          },
+          {
+            "tex": "\\vec{v}\\ \\text{tangent à la trajectoire}",
+            "at": "c05:tangent"
+          },
+          {
+            "tex": "\\vec{v}\\,\\left(\\dot{x}\\,;\\,\\dot{y}\\,;\\,\\dot{z}\\right)\\ \\text{en m}\\cdot\\text{s}^{-1}",
+            "at": "c06:0"
+          },
+          {
+            "tex": "v_{\\text{moy}}=\\dfrac{d}{\\Delta t}\\qquad v=\\|\\vec{v}\\|",
+            "at": "c06b:0",
+            "box": true
+          }
+        ]
+      },
+      {
+        "id": "acceleration",
+        "type": "steps",
+        "heading": "Le vecteur accélération",
+        "at": "c07",
+        "steps": [
+          {
+            "tex": "\\vec{a}=\\dfrac{d\\vec{v}}{dt}\\quad(\\text{m}\\cdot\\text{s}^{-2})",
+            "at": "c07:0"
+          },
+          {
+            "tex": "\\text{Frenet : }\\ \\vec{a}=a_t\\,\\vec{\\tau}+a_n\\,\\vec{n}",
+            "at": "c08:Frenet"
+          },
+          {
+            "tex": "a_t=\\dfrac{dv}{dt}\\qquad a_n=\\dfrac{v^2}{\\rho}",
+            "at": "c08:tangentielle",
+            "box": true
+          }
+        ]
+      },
+      {
+        "id": "mouvements",
+        "type": "cards",
+        "heading": "Les 3 mouvements à connaître",
+        "at": "c09",
+        "cols": 3,
+        "items": [
+          {
+            "title": "Rectiligne uniforme",
+            "tex": "\\begin{gathered}\\vec{a}=\\vec{0}\\\\ x=vt+x_0\\end{gathered}",
+            "at": "c09:rectiligne"
+          },
+          {
+            "title": "Rectiligne unif. varié",
+            "tex": "\\begin{gathered}a=\\text{cste}\\\\ x=\\tfrac{1}{2}at^2+v_0t+x_0\\end{gathered}",
+            "at": "c10:rectiligne"
+          },
+          {
+            "title": "Circulaire uniforme",
+            "tex": "\\begin{gathered}v=\\text{cste}\\\\ a=\\dfrac{v^2}{R}\\end{gathered}",
+            "at": "c11:circulaire"
+          }
+        ],
+        "stamp": {
+          "text": "Ex. : a = 2 m/s², t = 3 s → x = 9 m",
+          "at": "c10b:Exemple"
+        }
+      },
+      {
+        "id": "relation",
+        "type": "steps",
+        "heading": "Relation sans le temps (MRUV)",
+        "at": "c12",
+        "steps": [
+          {
+            "tex": "v^2-v_0^2=2a\\,(x-x_0)",
+            "at": "c12:carré"
+          },
+          {
+            "tex": "0-20^2=2\\times(-4)\\times d",
+            "at": "c12b:freiner"
+          },
+          {
+            "tex": "d=\\dfrac{400}{8}=50\\ \\text{m}",
+            "at": "c12b:faut",
+            "box": true
+          }
+        ]
+      },
+      {
+        "id": "nature",
+        "type": "cards",
+        "heading": "Accéléré ou retardé ?",
+        "at": "c13",
+        "cols": 3,
+        "items": [
+          {
+            "title": "Accéléré",
+            "tex": "\\vec{a}\\cdot\\vec{v}>0",
+            "at": "c14:Positif"
+          },
+          {
+            "title": "Retardé",
+            "tex": "\\vec{a}\\cdot\\vec{v}<0",
+            "at": "c14:Négatif"
+          },
+          {
+            "title": "Uniforme",
+            "tex": "\\vec{a}\\cdot\\vec{v}=0",
+            "at": "c14:Nul"
+          }
+        ],
+        "stamp": {
+          "text": "Le signe de a · v décide !",
+          "at": "c13:produit"
+        }
+      },
+      {
+        "id": "outro",
+        "type": "outro",
+        "at": "c15",
+        "next": "CE SOIR · 19 h 00",
+        "nextTitle": "Exercice corrigé type bac",
+        "nextSub": "Cinématique du point",
+        "subscribeAt": "c15:Abonne"
+      }
+    ]
+  },
+  "exercice": {
+    "parts": [
+      {
+        "label": "Accroche",
+        "scenes": [
+          "hook"
+        ]
+      },
+      {
+        "label": "Énoncé",
+        "scenes": [
+          "enonce"
+        ]
+      },
+      {
+        "label": "Question 1",
+        "scenes": [
+          "q1"
+        ]
+      },
+      {
+        "label": "Question 2",
+        "scenes": [
+          "q2"
+        ]
+      },
+      {
+        "label": "Question 3",
+        "scenes": [
+          "q3"
+        ]
+      },
+      {
+        "label": "Question 4",
+        "scenes": [
+          "q4"
+        ]
+      },
+      {
+        "label": "À suivre",
+        "scenes": [
+          "outro"
+        ]
+      }
+    ],
+    "vertical": [
+      "e01",
+      "e02",
+      "e04",
+      "e05",
+      "e06",
+      "e07",
+      "e09",
+      "e10",
+      "e11"
+    ],
+    "scenes": [
+      {
+        "id": "hook",
+        "type": "hook",
+        "items": [
+          {
+            "text": "EXERCICE TYPE BAC",
+            "at": "e01:0",
+            "y": -0.22
+          },
+          {
+            "text": "PRESQUE CHAQUE ANNÉE…",
+            "at": "e01:presque",
+            "y": 0.0,
+            "shake": true
+          },
+          {
+            "text": "BLOQUÉ À LA Q1 ?",
+            "at": "e01:beaucoup",
+            "y": 0.22,
+            "shake": true,
+            "color": "pink"
+          }
+        ],
+        "counter": {
+          "from": 1,
+          "to": 1,
+          "prefix": "Question ",
+          "at": "e01:question"
+        }
+      },
+      {
+        "id": "enonce",
+        "type": "statement",
+        "heading": "Énoncé",
+        "at": "e02",
+        "lines": [
+          {
+            "tex": "x(t)=2t",
+            "at": "e02:x"
+          },
+          {
+            "tex": "y(t)=t^2-4t\\quad(\\text{en m, } t \\text{ en s})",
+            "at": "e02:y"
+          },
+          {
+            "text": "1) Trajectoire   2) Vitesse à t = 1 s   3) Accélération   4) Nature du mouvement",
+            "at": "e03:0",
+            "small": true
+          }
+        ]
+      },
+      {
+        "id": "q1",
+        "type": "steps",
+        "heading": "Question 1 · équation de la trajectoire",
+        "at": "e04",
+        "steps": [
+          {
+            "tex": "x=2t\\ \\Rightarrow\\ t=\\dfrac{x}{2}",
+            "at": "e04:tire"
+          },
+          {
+            "tex": "y=\\left(\\dfrac{x}{2}\\right)^2-4\\times\\dfrac{x}{2}",
+            "at": "e05:remplace"
+          },
+          {
+            "tex": "y=\\dfrac{x^2}{4}-2x\\quad\\text{(parabole)}",
+            "at": "e05:égale",
+            "box": true
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "type": "steps",
+        "heading": "Question 2 · vecteur vitesse",
+        "at": "e06",
+        "steps": [
+          {
+            "tex": "v_x=\\dot{x}=2",
+            "at": "e06:dérive"
+          },
+          {
+            "tex": "v_y=\\dot{y}=2t-4",
+            "at": "e06:v:2"
+          },
+          {
+            "tex": "t=1\\ \\text{s}\\ :\\ \\vec{v}\\,(2\\,;\\,-2)",
+            "at": "e07:0"
+          },
+          {
+            "tex": "\\|\\vec{v}\\|=\\sqrt{8}=2\\sqrt{2}\\approx 2{,}8\\ \\text{m/s}",
+            "at": "e07:norme",
+            "box": true
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "type": "steps",
+        "heading": "Question 3 · vecteur accélération",
+        "at": "e08",
+        "steps": [
+          {
+            "tex": "a_x=\\dot{v}_x=0\\qquad a_y=\\dot{v}_y=2",
+            "at": "e08:dérive"
+          },
+          {
+            "tex": "\\|\\vec{a}\\|=2\\ \\text{m}\\cdot\\text{s}^{-2}\\ \\text{(constante)}",
+            "at": "e08:constante",
+            "box": true
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "type": "graph",
+        "heading": "Question 4 · nature du mouvement",
+        "at": "e09",
+        "formula": {
+          "tex": "\\vec{a}\\cdot\\vec{v}=2(2t-4)=4t-8",
+          "at": "e09:produit"
+        },
+        "view": {
+          "xmin": -0.6,
+          "xmax": 8.6,
+          "ymin": -4.8,
+          "ymax": 1.2
+        },
+        "curves": [
+          {
+            "fn": "x**2/4-2*x",
+            "from": 0,
+            "to": 8.4,
+            "at": "e09:0",
+            "draw": 2.2,
+            "color": "cyan"
+          }
+        ],
+        "points": [
+          {
+            "x": 1,
+            "y": -1.75,
+            "label": "retardé",
+            "at": "e10:retardé",
+            "color": "pink"
+          },
+          {
+            "x": 4,
+            "y": -4,
+            "label": "t = 2 s",
+            "at": "e10:Après",
+            "color": "yellow",
+            "big": true
+          },
+          {
+            "x": 7,
+            "y": -1.75,
+            "label": "accéléré",
+            "at": "e10:accéléré",
+            "color": "green"
+          }
+        ],
+        "note": {
+          "text": "a·v change de signe à t = 2 s",
+          "at": "e10:Après"
+        }
+      },
+      {
+        "id": "outro",
+        "type": "outro",
+        "at": "e11",
+        "next": "DEMAIN · 7 h 00",
+        "nextTitle": "Le tissu nerveux et le message nerveux",
+        "nextSub": "Biologie · B1 (série SE)",
+        "subscribeAt": "e11:Abonne"
+      }
+    ]
+  }
+}

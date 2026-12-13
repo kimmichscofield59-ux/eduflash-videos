@@ -1,0 +1,122 @@
+{
+ "cours-h": {
+  "duration": 110.34,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Position & vitesse",
+    "start": 11.31
+   },
+   {
+    "label": "Accélération",
+    "start": 39.28
+   },
+   {
+    "label": "Mouvements",
+    "start": 50.86
+   },
+   {
+    "label": "Accéléré ou retardé",
+    "start": 93.86
+   },
+   {
+    "label": "À suivre",
+    "start": 104.38
+   }
+  ]
+ },
+ "cours-v": {
+  "duration": 58.57,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Position & vitesse",
+    "start": 11.31
+   },
+   {
+    "label": "Accélération",
+    "start": 16.61
+   },
+   {
+    "label": "Mouvements",
+    "start": 21.89
+   },
+   {
+    "label": "Accéléré ou retardé",
+    "start": 42.09
+   },
+   {
+    "label": "À suivre",
+    "start": 52.61
+   }
+  ]
+ },
+ "exercice-h": {
+  "duration": 60.79,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Énoncé",
+    "start": 5.06
+   },
+   {
+    "label": "Question 1",
+    "start": 17.46
+   },
+   {
+    "label": "Question 2",
+    "start": 26.05
+   },
+   {
+    "label": "Question 3",
+    "start": 37.84
+   },
+   {
+    "label": "Question 4",
+    "start": 44.58
+   },
+   {
+    "label": "À suivre",
+    "start": 54.86
+   }
+  ]
+ },
+ "exercice-v": {
+  "duration": 49.32,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Énoncé",
+    "start": 5.06
+   },
+   {
+    "label": "Question 1",
+    "start": 12.73
+   },
+   {
+    "label": "Question 2",
+    "start": 21.32
+   },
+   {
+    "label": "Question 4",
+    "start": 33.11
+   },
+   {
+    "label": "À suivre",
+    "start": 43.39
+   }
+  ]
+ }
+}

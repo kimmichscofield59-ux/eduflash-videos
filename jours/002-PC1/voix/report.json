@@ -1,0 +1,263 @@
+[
+ {
+  "id": "c01",
+  "whisper": "vitesse, accélération, vecteur. En cinématique, beaucoup d 'élèves confondent tout et perdent des points faciles au bac.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.07,
+  "dur": 5.88,
+  "tail_energy_ratio": 0.004
+ },
+ {
+  "id": "c02",
+  "whisper": "Aujourd 'hui, on remet de l 'ordre, position, vitesse, accélération et les trois mouvements à connaître par cœur.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 5.25,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "c03",
+  "whisper": "Tout commence par un repère. La position du point M est donnée par le vecteur OM de coordonnées X, Y et Z qui dépendent du temps.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.13,
+  "dur": 7.28,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c04",
+  "whisper": "Ce sont les équations horaires. En éliminant t, on obtient l 'équation de la trajectoire.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 4.13,
+  "tail_energy_ratio": 0.002
+ },
+ {
+  "id": "c05",
+  "whisper": "Le vecteur vitesse est la dérivée du vecteur position par rapport au temps. Il est toujours tangent à la trajectoire.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.1,
+  "dur": 5.18,
+  "tail_energy_ratio": 0.002
+ },
+ {
+  "id": "c06",
+  "whisper": "Ces coordonnées sont les dérivées de X, de Y, et de Z en mètres par seconde.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.1,
+  "dur": 4.23,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c06b",
+  "whisper": "Attention, la vitesse moyenne, c 'est la distance parcourue divisée par la durée. La vitesse instantanée, c 'est la norme du vecteur vitesse.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.08,
+  "dur": 6.55,
+  "tail_energy_ratio": 0.011
+ },
+ {
+  "id": "c07",
+  "whisper": "Le vecteur accélération est la dérivée du vecteur vitesse. Il s 'exprime en mètres par seconde carré.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 5.16,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c08",
+  "whisper": "Dans la base de freiné, il a deux composantes, la tangentielle des V sur des T et la normale V² sur le rayon de courbure.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.14,
+  "dur": 6.18,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c09",
+  "whisper": "Premier mouvement, rectiligne uniforme. L 'accélération est nulle et x égale v fois t plus x0.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 6.1,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "c10",
+  "whisper": "Deuxième, rectiligne uniformément variée, l 'accélération est constante et x égale 1 demi à t carré plus v0t plus x0.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.15,
+  "dur": 7.95,
+  "tail_energy_ratio": 0.006
+ },
+ {
+  "id": "c10b",
+  "whisper": "Exemple, une voiture part du repos avec une accélération de 2 mètres par seconde carré. Après 3 secondes, elle a parcouru 9 mètres.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.09,
+  "dur": 6.65,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c11",
+  "whisper": "Troisième, circulaire uniforme. La vitesse garde la même valeur et l 'accélération, sans tripette, vaut V² sur R.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.1,
+  "dur": 5.79,
+  "tail_energy_ratio": 0.002
+ },
+ {
+  "id": "c12",
+  "whisper": "Pour le mouvement uniformément varié, retient aussi cette relation sans le temps, v² -v0² égale 2a x x -x0.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.13,
+  "dur": 8.77,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c12b",
+  "whisper": "Par exemple, pour freiner de 20 m par seconde jusqu 'à l 'arrêt, avec une décélération de 4 m par seconde carré, il faut 50 m.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 7.02,
+  "tail_energy_ratio": 0.004
+ },
+ {
+  "id": "c13",
+  "whisper": "Enfin, pour savoir si le mouvement est accéléré ou retardé, calcule le produit scalaire de A et de V.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.14,
+  "dur": 5.03,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c14",
+  "whisper": "Positif, le mouvement est accéléré. Négatif, il est retardé. Nul, la valeur de la vitesse ne change pas.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 5.25,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c15",
+  "whisper": "Ce soir à 19h, on applique tout ça sur un exercice corrigé type back. Abonne -toi pour ne pas le rater.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.15,
+  "dur": 5.65,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e01",
+  "whisper": "Cet exercice de cinématique tombe presque chaque année au bac, et beaucoup bloquent dès la question 1.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.13,
+  "dur": 5.0,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e02",
+  "whisper": "Un point M se déplace dans un plan. Ces équations horaires sont x égale de t et i égale t carré moins 4t en mètre.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.15,
+  "dur": 7.55,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e03",
+  "whisper": "On demande la trajectoire, la vitesse à une seconde, l 'accélération, puis la nature du mouvement.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.07,
+  "dur": 4.61,
+  "tail_energy_ratio": 0.007
+ },
+ {
+  "id": "e04",
+  "whisper": "Question 1, de x égale de t entier t égale x sur 2.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 3.14,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "e05",
+  "whisper": "On remplace donc igual x² sur 4 moins 2x. La trajectoire est une parabole.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 5.21,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "e06",
+  "whisper": "Question 2, en dérive, vx égale 2 et v10 à y égale de témoigne 4.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 4.28,
+  "tail_energy_ratio": 0.002
+ },
+ {
+  "id": "e07",
+  "whisper": "A une seconde, Vx vaut 2 et Vi vaut moins 2. La norme vaut 2 racines de 2, environ 2 ,8 mètres par seconde.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 7.27,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e08",
+  "whisper": "Question 3, on dérive encore AX égale 0 et AID égale 2, l 'accélération est constante, 2 mètres par seconde carré.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 6.62,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e09",
+  "whisper": "Question 4. Le produit scalaire de A et de V vaut 4t -8.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.13,
+  "dur": 4.1,
+  "tail_energy_ratio": 0.007
+ },
+ {
+  "id": "e10",
+  "whisper": "Avant 2 secondes, il était négatif, le mouvement est retardé, après 2 secondes, il est positif, le mouvement est accéléré.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.1,
+  "dur": 5.94,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e11",
+  "whisper": "Demain à 7h, place à la biologie avec le tissu nerveux et le message nerveux. Abonne -toi pour ne rien rater",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.13,
+  "dur": 5.62,
+  "tail_energy_ratio": 0.006
+ }
+]

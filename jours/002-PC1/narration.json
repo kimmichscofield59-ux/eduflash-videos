@@ -1,0 +1,164 @@
+{
+ "day": 2,
+ "date": "2026-12-14",
+ "code": "PC1",
+ "chapter": "Cinématique du point",
+ "serie": "SM/SE",
+ "voice": {
+  "service": "ElevenLabs",
+  "voice_id": "TGAegA0zNRi8I6nUdq3i",
+  "name": "Adam - Instructor",
+  "model_id": "eleven_multilingual_v2",
+  "flow_id": "bJkL2Pjexow3jyzXTbnd"
+ },
+ "cours": [
+  {
+   "id": "c01",
+   "scene": "hook",
+   "text": "Vitesse, accélération, vecteurs : en cinématique, beaucoup d'élèves confondent tout, et perdent des points faciles au bac."
+  },
+  {
+   "id": "c02",
+   "scene": "title",
+   "text": "Aujourd'hui, on remet de l'ordre : position, vitesse, accélération, et les trois mouvements à connaître par cœur."
+  },
+  {
+   "id": "c03",
+   "scene": "repere",
+   "text": "Tout commence par un repère. La position du point M est donnée par le vecteur O M, de coordonnées x, y et z, qui dépendent du temps."
+  },
+  {
+   "id": "c04",
+   "scene": "repere",
+   "text": "Ce sont les équations horaires. En éliminant t, on obtient l'équation de la trajectoire."
+  },
+  {
+   "id": "c05",
+   "scene": "vitesse",
+   "text": "Le vecteur vitesse est la dérivée du vecteur position par rapport au temps. Il est toujours tangent à la trajectoire."
+  },
+  {
+   "id": "c06",
+   "scene": "vitesse",
+   "text": "Ses coordonnées sont les dérivées de x, de y et de z, en mètres par seconde."
+  },
+  {
+   "id": "c06b",
+   "scene": "vitesse",
+   "text": "Attention : la vitesse moyenne, c'est la distance parcourue divisée par la durée. La vitesse instantanée, c'est la norme du vecteur vitesse."
+  },
+  {
+   "id": "c07",
+   "scene": "acceleration",
+   "text": "Le vecteur accélération est la dérivée du vecteur vitesse. Il s'exprime en mètres par seconde carrée."
+  },
+  {
+   "id": "c08",
+   "scene": "acceleration",
+   "text": "Dans la base de Frenet, il a deux composantes : la tangentielle, d v sur d t, et la normale, v carré sur le rayon de courbure."
+  },
+  {
+   "id": "c09",
+   "scene": "mouvements",
+   "text": "Premier mouvement : rectiligne uniforme. L'accélération est nulle, et x égale v fois t, plus x zéro."
+  },
+  {
+   "id": "c10",
+   "scene": "mouvements",
+   "text": "Deuxième : rectiligne uniformément varié. L'accélération est constante, et x égale un demi a t carré, plus v zéro t, plus x zéro."
+  },
+  {
+   "id": "c10b",
+   "scene": "exemple",
+   "text": "Exemple : une voiture part du repos avec une accélération de deux mètres par seconde carrée. Après trois secondes, elle a parcouru neuf mètres."
+  },
+  {
+   "id": "c11",
+   "scene": "mouvements",
+   "text": "Troisième : circulaire uniforme. La vitesse garde la même valeur, et l'accélération, centripète, vaut v carré sur R."
+  },
+  {
+   "id": "c12",
+   "scene": "relation",
+   "text": "Pour le mouvement uniformément varié, retiens aussi cette relation sans le temps : v carré moins v zéro carré égale deux a, fois x moins x zéro."
+  },
+  {
+   "id": "c12b",
+   "scene": "relation",
+   "text": "Par exemple, pour freiner de vingt mètres par seconde jusqu'à l'arrêt, avec une décélération de quatre mètres par seconde carrée, il faut cinquante mètres."
+  },
+  {
+   "id": "c13",
+   "scene": "nature",
+   "text": "Enfin, pour savoir si le mouvement est accéléré ou retardé, calcule le produit scalaire de a et de v."
+  },
+  {
+   "id": "c14",
+   "scene": "nature",
+   "text": "Positif : le mouvement est accéléré. Négatif : il est retardé. Nul : la valeur de la vitesse ne change pas."
+  },
+  {
+   "id": "c15",
+   "scene": "outro",
+   "text": "Ce soir à dix-neuf heures, on applique tout ça sur un exercice corrigé type bac. Abonne-toi pour ne pas le rater !"
+  }
+ ],
+ "exercice": [
+  {
+   "id": "e01",
+   "scene": "hook",
+   "text": "Cet exercice de cinématique tombe presque chaque année au bac, et beaucoup bloquent dès la question un."
+  },
+  {
+   "id": "e02",
+   "scene": "enonce",
+   "text": "Un point M se déplace dans un plan. Ses équations horaires sont : x égale deux t, et y égale t carré moins quatre t, en mètres."
+  },
+  {
+   "id": "e03",
+   "scene": "enonce",
+   "text": "On demande la trajectoire, la vitesse à une seconde, l'accélération, puis la nature du mouvement."
+  },
+  {
+   "id": "e04",
+   "scene": "q1",
+   "text": "Question un. De x égale deux t, on tire t égale x sur deux."
+  },
+  {
+   "id": "e05",
+   "scene": "q1",
+   "text": "On remplace dans y : y égale x carré sur quatre, moins deux x. La trajectoire est une parabole."
+  },
+  {
+   "id": "e06",
+   "scene": "q2",
+   "text": "Question deux. On dérive : v x égale deux, et v y égale deux t moins quatre."
+  },
+  {
+   "id": "e07",
+   "scene": "q2",
+   "text": "À une seconde, v x vaut deux et v y vaut moins deux. La norme vaut deux racine de deux, environ deux virgule huit mètres par seconde."
+  },
+  {
+   "id": "e08",
+   "scene": "q3",
+   "text": "Question trois. On dérive encore : a x égale zéro, et a y égale deux. L'accélération est constante : deux mètres par seconde carrée."
+  },
+  {
+   "id": "e09",
+   "scene": "q4",
+   "text": "Question quatre. Le produit scalaire de a et de v vaut quatre t moins huit."
+  },
+  {
+   "id": "e10",
+   "scene": "q4",
+   "text": "Avant deux secondes, il est négatif : le mouvement est retardé. Après deux secondes, il est positif : le mouvement est accéléré.",
+   "spoken": "Avant deux secondes, il était négatif : le mouvement est retardé. Après deux secondes, il est positif : le mouvement est accéléré."
+  },
+  {
+   "id": "e11",
+   "scene": "outro",
+   "text": "Demain à sept heures, place à la biologie, avec le tissu nerveux et le message nerveux. Abonne-toi pour ne rien rater !"
+  }
+ ]
+}

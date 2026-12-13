@@ -166,7 +166,7 @@ const Cards: React.FC<P> = ({ sc, t, L }) => {
           const rot = interpolate(p, [0, 1], [-100, 0]);
           return (
             <div key={i} style={{
-              height: L.v ? (n === 4 ? 260 : 240) : n === 4 ? 300 : 340, borderRadius: 30, background: C.card,
+              minHeight: L.v ? (n === 4 ? 260 : 240) : n === 4 ? 300 : 340, padding: L.v ? '22px 24px' : '24px 20px', boxSizing: 'border-box', borderRadius: 30, background: C.card,
               border: `2px solid ${p > 0.5 ? [C.cyan, C.yellow, C.pink, C.green][i % 4] : C.cardBorder}`,
               display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 18,
               transform: `rotateY(${rot}deg) translateY(${(1 - p) * 30}px)`, opacity: clamp01(p * 2), backfaceVisibility: 'hidden',

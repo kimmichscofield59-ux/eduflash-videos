@@ -186,9 +186,9 @@ const Subtitles: React.FC<{ t: number; L: Layout; sentences: any[] }> = ({ t, L,
           const said = t >= w.e;
           return (
             <span key={w.i} style={{
-              display: 'inline-block', margin: '0 0.18em',
+              display: 'inline-block', margin: '0 0.25em',
               color: active ? C.yellow : said ? C.text : 'rgba(244,246,255,0.45)',
-              transform: `scale(${active ? 1.08 : 1})`,
+              transform: `scale(${active ? 1.04 : 1})`,
               textShadow: active ? `0 0 18px rgba(255,200,61,0.6)` : 'none',
             }}>{w.w}</span>
           );

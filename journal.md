@@ -33,3 +33,37 @@ Suivi jour par jour de la production et de la programmation (heure de Conakry, G
   4. Metricool renvoie `timezone: Africa/Casablanca` dans la réponse de création, mais la relecture en Africa/Conakry affiche bien 07:00 et 19:00 (l'heure de création 18:01 correspond à l'heure GMT réelle) : horaires corrects.
   5. TikTok exige `tiktokData.title` (1er essai refusé « TikTok title is required »).
   6. Fin de l'exercice : 0,55 s de silence final (carton de fin), légèrement au-dessus de 0,5 s ; à réduire dans `build_day.py` (TAIL) à l'avenir.
+
+## Jour 002 — lundi 14 décembre 2026 — PC1 · Cinématique du point (Terminale SM/SE)
+
+- **Exécution** : dimanche 13/12/2026 vers 12 h 07 – 12 h 50 (Conakry).
+- **Statut** : ✅ **programmé** dans Metricool (6 publications, statut PENDING, relues en Africa/Conakry : 07:00 et 19:00).
+- **Dossier** : `jours/002-PC1/` (`narration.json`, `video.json`, `voix/*.timings.json`, `voix/report.json`, `voix/el_sessions.txt`, `build_summary.json`).
+- **Voix** : **ElevenLabs** (Fish Audio insuffisant : 524 crédits pour ≈ 3 300 nécessaires). Voix « Adam - Instructor » (affichée ainsi par l'API ; c'est bien la voix de la consigne), `voice_id` `TGAegA0zNRi8I6nUdq3i`, modèle `eleven_multilingual_v2`, `generations_count` = 1, flow `bJkL2Pjexow3jyzXTbnd`. 29 phrases, 1 appel par phrase.
+- **Crédits** : ElevenLabs 3 268 caractères utilisés → reste **6 732 / 10 000** (remise à zéro le 12/01/2027). Fish Audio inchangé : **524**.
+- **Vidéos** : cours 16:9 1 min 50 s (50,8 Mo) · cours 9:16 59 s (27,6 Mo) · exercice 16:9 1 min 01 s (29,1 Mo) · exercice 9:16 49 s (23,5 Mo). ffprobe : 1920×1080 / 1080×1920, 30 i/s, h264 + aac ; aucun silence > 0,5 s (silencedetect −45 dB).
+- **Exercice** : x = 2t, y = t² − 4t → trajectoire y = x²/4 − 2x ; v(2 ; 2t − 4), à t = 1 s ‖v‖ = √8 = 2√2 ≈ 2,8 m/s ; a(0 ; 2), 2 m/s² constant ; a·v = 4t − 8 → retardé avant 2 s, accéléré après (sommet (4 ; −4) à t = 2 s). Exemples du cours : ½·2·3² = 9 m ; d = 20²/(2·4) = 50 m. Vérifiés.
+- **Hébergement** : branche orpheline `media-jour-002`, vérifiée `curl -sIL` (HTTP 200, tailles identiques) :
+  - https://raw.githubusercontent.com/kimmichscofield59-ux/eduflash-videos/media-jour-002/jour-002-cours-16x9.mp4
+  - https://raw.githubusercontent.com/kimmichscofield59-ux/eduflash-videos/media-jour-002/jour-002-cours-9x16.mp4
+  - https://raw.githubusercontent.com/kimmichscofield59-ux/eduflash-videos/media-jour-002/jour-002-exercice-16x9.mp4
+  - https://raw.githubusercontent.com/kimmichscofield59-ux/eduflash-videos/media-jour-002/jour-002-exercice-9x16.mp4
+- **Metricool** (marque 8189322, 14/12/2026, Africa/Conakry) :
+  - 07:00 cours · YouTube (id 466194863) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=-5861491568720328248
+  - 07:00 cours · TikTok (id 466194893) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=4733155533249269166
+  - 07:00 cours · Facebook Reel (id 466194919) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=1936472526072070519
+  - 19:00 exercice · YouTube (id 466194990) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=-2597554391673713349
+  - 19:00 exercice · TikTok (id 466195043) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=8606130121920237029
+  - 19:00 exercice · Facebook Reel (id 466195085) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=4315147004537488807
+- **Branches media** : aucune de plus de 7 jours à supprimer (`media-jour-001` gardée).
+- **Problèmes** :
+  1. Crédits Fish Audio épuisés (524) → bascule ElevenLabs pour toute la journée. Il reste ≈ 2 journées ElevenLabs ; **recharger Fish Audio** (ou passer ElevenLabs en payant) avant le jour 005.
+  2. ElevenLabs gratuit : limite de générations **par minute**. 1 appel refusé (non facturé, « per-minute generation limit ») en lançant ~10 appels d'un coup ; relancé une minute plus tard. Leçon : lancer par lots de ≤ 8 puis attendre ~1 min.
+  3. e10 : la voix a dit « il **était** négatif » au lieu de « il est négatif » (sens inchangé) ; sous-titres alignés sur l'audio (`spoken` dans narration.json), non régénéré.
+  4. Whisper medium transcrit mal les lettres isolées (« deux t » → « de t », « v y » → « v10 à y », Frenet → « freiné », centripète → « sans tripette ») ; vérifié avec une invite de contexte (`initial_prompt`) : audio conforme.
+  5. Durées encore sous la cible (cours 1 min 50, exercice 1 min 01) pour ménager le quota ElevenLabs gratuit.
+- **Améliorations du modèle (poussées)** :
+  - `build_day.py` : en 9:16, un élément dont la phrase n'est pas gardée n'est plus affiché (avant, il apparaissait dès le début de la scène sans narration) ; TAIL 0,35 → 0,25 s.
+  - `Main.tsx` : espace entre mots des sous-titres 0,25 em et zoom du mot actif 1,04 (les mots se collaient).
+  - `scenes.tsx` : cartes en `minHeight` + marge intérieure (titres collés au bord en 9:16).
+- **Leçons** : télécharger l'audio ElevenLabs depuis `elevenlabsusercontent.com` fonctionne (pas `storage.elevenlabsusercontent.com`, bloqué mais inutile). `creative_get_flow_run_status` accepte jusqu'à 20 session_ids : récupérer `media[].url` + `words` en 2 appels. Chapitres YouTube : chaque chapitre doit durer ≥ 10 s (fusionner les courts).
