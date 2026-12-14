@@ -67,3 +67,33 @@ Suivi jour par jour de la production et de la programmation (heure de Conakry, G
   - `Main.tsx` : espace entre mots des sous-titres 0,25 em et zoom du mot actif 1,04 (les mots se collaient).
   - `scenes.tsx` : cartes en `minHeight` + marge intérieure (titres collés au bord en 9:16).
 - **Leçons** : télécharger l'audio ElevenLabs depuis `elevenlabsusercontent.com` fonctionne (pas `storage.elevenlabsusercontent.com`, bloqué mais inutile). `creative_get_flow_run_status` accepte jusqu'à 20 session_ids : récupérer `media[].url` + `words` en 2 appels. Chapitres YouTube : chaque chapitre doit durer ≥ 10 s (fusionner les courts).
+
+## Jour 003 — mardi 15 décembre 2026 — B1 · Le tissu nerveux et le message nerveux (Terminale SE)
+
+- **Exécution** : lundi 14/12/2026 vers 12 h 01 – 12 h 35 (Conakry).
+- **Statut** : ✅ **programmé** dans Metricool (6 publications, statut PENDING, relues en Africa/Conakry : 07:00 et 19:00).
+- **Dossier** : `jours/003-B1/` (`narration.json`, `video.json`, `voix/*.timings.json`, `voix/report.json`, `voix/el_sessions.txt`, `build_summary.json`).
+- **Voix** : **ElevenLabs** (Fish Audio toujours à 524 crédits). « Adam - Instructor », `voice_id` `TGAegA0zNRi8I6nUdq3i`, `eleven_multilingual_v2`, `generations_count` = 1, flow `4pWslcyQSKtac7RTgx2M`. 23 phrases, 1 appel par phrase, aucune régénération.
+- **Crédits** : ElevenLabs 2 881 caractères utilisés → reste **3 851 / 10 000** (remise à zéro le 12/01/2027). Fish Audio : **524**.
+- **Vidéos** : cours 16:9 1 min 24 s (40,6 Mo) · cours 9:16 1 min 06 s (31,3 Mo) · exercice 16:9 56 s (27,6 Mo) · exercice 9:16 56 s (27,0 Mo). ffprobe : 1920×1080 / 1080×1920, 30 i/s, h264 + aac ; aucun silence > 0,5 s (silencedetect −45 dB).
+- **Contenu** : neurone (corps cellulaire, dendrites, axone, myéline) ; potentiel de repos ≈ −70 mV (K⁺ dedans, Na⁺ dehors, pompe Na⁺/K⁺) ; potentiel d'action (dépolarisation Na⁺ → +30 mV, repolarisation K⁺, hyperpolarisation), courbe animée ; tout ou rien, codage en fréquence ; propagation de proche en proche / saltatoire.
+- **Exercice** : R1 à 2 cm (2 ms), R2 à 6 cm (4 ms), −70 → +30 mV. A = 100 mV ; v = 0,04 m / 0,002 s = 20 m/s ; fibre sans doute myélinisée ; stimulus ×2 → même amplitude (tout ou rien, fibre isolée). Vérifié.
+- **Hébergement** : branche orpheline `media-jour-003`, vérifiée `curl -sIL` (HTTP 200, tailles identiques) :
+  - https://raw.githubusercontent.com/kimmichscofield59-ux/eduflash-videos/media-jour-003/jour-003-cours-16x9.mp4
+  - https://raw.githubusercontent.com/kimmichscofield59-ux/eduflash-videos/media-jour-003/jour-003-cours-9x16.mp4
+  - https://raw.githubusercontent.com/kimmichscofield59-ux/eduflash-videos/media-jour-003/jour-003-exercice-16x9.mp4
+  - https://raw.githubusercontent.com/kimmichscofield59-ux/eduflash-videos/media-jour-003/jour-003-exercice-9x16.mp4
+- **Metricool** (marque 8189322, 15/12/2026, Africa/Conakry) :
+  - 07:00 cours · YouTube (id 467602457) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=-1224448012553404054
+  - 07:00 cours · TikTok (id 467602521) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=-1309211889525243140
+  - 07:00 cours · Facebook Reel (id 467602549) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=-1913783796640824484
+  - 19:00 exercice · YouTube (id 467602730) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=-3033888378649884139
+  - 19:00 exercice · TikTok (id 467602832) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=7971922228097467691
+  - 19:00 exercice · Facebook Reel (id 467602871) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=-945789094073120776
+- **Branches media** : aucune de plus de 7 jours (001 et 002 gardées).
+- **Problèmes** :
+  1. ⚠️ **Crédits** : il reste 3 851 caractères ElevenLabs ≈ **une seule journée** (jour 004). Sans recharge Fish Audio ou ElevenLabs payant, le **jour 005 (AL 1.1, jeudi 17/12)** ne pourra pas être produit.
+  2. Durées encore sous la cible (cours 1 min 24, exercice 56 s) pour ménager le quota gratuit.
+  3. Contrôle visuel : en 9:16, les étiquettes « −70 mV » / « +30 mV » de l'accroche se chevauchaient, et les étapes trop longues débordaient ; corrigé (positions en quinconce, textes raccourcis) avant rendu.
+- **Améliorations du modèle (poussées)** : scène `graph` : étiquettes d'axes configurables (`xlabel`, `ylabel`, ex. « t (ms) », « V (mV) ») — utile hors maths (biologie, physique).
+- **Leçons** : 3 lots de ≤ 8 appels ElevenLabs espacés de ~30 s : aucun refus « per-minute limit ». En 9:16, garder les textes KaTeX `\text{}` sous ~30 caractères. Les fonctions par morceaux (`a if x<… else b`) marchent dans `fn` pour tracer une courbe de potentiel d'action.

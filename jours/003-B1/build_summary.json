@@ -1,0 +1,134 @@
+{
+ "cours-h": {
+  "duration": 83.61,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Le neurone",
+    "start": 10.11
+   },
+   {
+    "label": "Potentiel de repos",
+    "start": 21.03
+   },
+   {
+    "label": "Potentiel d'action",
+    "start": 35.41
+   },
+   {
+    "label": "Tout ou rien",
+    "start": 54.79
+   },
+   {
+    "label": "Propagation",
+    "start": 67.04
+   },
+   {
+    "label": "À suivre",
+    "start": 77.98
+   }
+  ]
+ },
+ "cours-v": {
+  "duration": 65.61,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Le neurone",
+    "start": 10.11
+   },
+   {
+    "label": "Potentiel de repos",
+    "start": 15.6
+   },
+   {
+    "label": "Potentiel d'action",
+    "start": 22.57
+   },
+   {
+    "label": "Tout ou rien",
+    "start": 41.95
+   },
+   {
+    "label": "Propagation",
+    "start": 54.2
+   },
+   {
+    "label": "À suivre",
+    "start": 59.98
+   }
+  ]
+ },
+ "exercice-h": {
+  "duration": 56.35,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Énoncé",
+    "start": 5.21
+   },
+   {
+    "label": "Question 1",
+    "start": 20.32
+   },
+   {
+    "label": "Question 2",
+    "start": 25.1
+   },
+   {
+    "label": "Question 3",
+    "start": 37.21
+   },
+   {
+    "label": "Question 4",
+    "start": 43.4
+   },
+   {
+    "label": "À suivre",
+    "start": 50.93
+   }
+  ]
+ },
+ "exercice-v": {
+  "duration": 56.35,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Énoncé",
+    "start": 5.21
+   },
+   {
+    "label": "Question 1",
+    "start": 20.32
+   },
+   {
+    "label": "Question 2",
+    "start": 25.1
+   },
+   {
+    "label": "Question 3",
+    "start": 37.21
+   },
+   {
+    "label": "Question 4",
+    "start": 43.4
+   },
+   {
+    "label": "À suivre",
+    "start": 50.93
+   }
+  ]
+ }
+}

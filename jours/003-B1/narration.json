@@ -1,0 +1,133 @@
+{
+ "day": 3,
+ "date": "2026-12-15",
+ "code": "B1",
+ "chapter": "Le tissu nerveux et le message nerveux",
+ "serie": "SE",
+ "voice": {
+  "service": "ElevenLabs",
+  "voice_id": "TGAegA0zNRi8I6nUdq3i",
+  "name": "Adam - Instructor",
+  "model_id": "eleven_multilingual_v2",
+  "flow_id": "4pWslcyQSKtac7RTgx2M"
+ },
+ "cours": [
+  {
+   "id": "c01",
+   "scene": "hook",
+   "text": "Potentiel de repos, potentiel d'action, influx nerveux : au bac, beaucoup d'élèves mélangent tout, et perdent des points faciles."
+  },
+  {
+   "id": "c02",
+   "scene": "title",
+   "text": "Aujourd'hui, on découvre le neurone, puis comment naît et se propage le message nerveux."
+  },
+  {
+   "id": "c03",
+   "scene": "neurone",
+   "text": "Le tissu nerveux est formé de neurones. Chaque neurone a un corps cellulaire, des dendrites, et un long prolongement : l'axone."
+  },
+  {
+   "id": "c04",
+   "scene": "neurone",
+   "text": "Les axones sont regroupés en fibres, et les fibres forment les nerfs. Beaucoup d'axones sont entourés d'une gaine de myéline."
+  },
+  {
+   "id": "c05",
+   "scene": "repos",
+   "text": "Au repos, l'intérieur de la fibre est négatif par rapport à l'extérieur : c'est le potentiel de repos, environ moins soixante-dix millivolts."
+  },
+  {
+   "id": "c06",
+   "scene": "repos",
+   "text": "Il vient d'une répartition inégale des ions : plus de potassium à l'intérieur, plus de sodium à l'extérieur, grâce à la pompe sodium-potassium."
+  },
+  {
+   "id": "c07",
+   "scene": "pa",
+   "text": "Si on stimule la fibre assez fort, un potentiel d'action apparaît : une brève inversion de la polarité, qui dure environ deux millisecondes."
+  },
+  {
+   "id": "c08",
+   "scene": "pa",
+   "text": "D'abord, la dépolarisation : les canaux à sodium s'ouvrent, le sodium entre, et le potentiel monte jusqu'à environ plus trente millivolts."
+  },
+  {
+   "id": "c09",
+   "scene": "pa",
+   "text": "Puis la repolarisation : le potassium sort. Enfin, une courte hyperpolarisation, avant le retour au repos."
+  },
+  {
+   "id": "c10",
+   "scene": "loi",
+   "text": "Retiens la loi du tout ou rien : sous le seuil, aucun potentiel d'action. Au-dessus du seuil, il a toujours la même amplitude."
+  },
+  {
+   "id": "c11",
+   "scene": "loi",
+   "text": "Alors comment coder un stimulus plus fort ? Par la fréquence : plus le stimulus est intense, plus les potentiels d'action sont nombreux."
+  },
+  {
+   "id": "c12",
+   "scene": "propag",
+   "text": "Le message se propage le long de l'axone. Sur une fibre sans myéline, il avance de proche en proche, lentement."
+  },
+  {
+   "id": "c13",
+   "scene": "propag",
+   "text": "Sur une fibre myélinisée, il saute d'un nœud de Ranvier au suivant : c'est la conduction saltatoire, beaucoup plus rapide."
+  },
+  {
+   "id": "c14",
+   "scene": "outro",
+   "text": "Ce soir à dix-neuf heures, on applique tout ça sur un exercice corrigé type bac. Abonne-toi pour ne pas le rater !"
+  }
+ ],
+ "exercice": [
+  {
+   "id": "e01",
+   "scene": "hook",
+   "text": "Cet exercice sur le message nerveux tombe presque chaque année au bac, et beaucoup bloquent dès la question un."
+  },
+  {
+   "id": "e02",
+   "scene": "enonce",
+   "text": "On stimule un axone isolé. Une électrode R un, placée à deux centimètres, enregistre le potentiel d'action deux millisecondes après la stimulation."
+  },
+  {
+   "id": "e03",
+   "scene": "enonce",
+   "text": "Une électrode R deux, placée à six centimètres, l'enregistre quatre millisecondes après. Le potentiel passe de moins soixante-dix à plus trente millivolts."
+  },
+  {
+   "id": "e04",
+   "scene": "q1",
+   "text": "Question un : l'amplitude. De moins soixante-dix à plus trente millivolts, elle vaut cent millivolts."
+  },
+  {
+   "id": "e05",
+   "scene": "q2",
+   "text": "Question deux : la vitesse. Entre R un et R deux, le message parcourt quatre centimètres en deux millisecondes."
+  },
+  {
+   "id": "e06",
+   "scene": "q2",
+   "text": "Donc v égale zéro virgule zéro quatre mètre, divisé par zéro virgule zéro zéro deux seconde : vingt mètres par seconde."
+  },
+  {
+   "id": "e07",
+   "scene": "q3",
+   "text": "Question trois : vingt mètres par seconde, c'est rapide. L'axone est donc sans doute myélinisé, avec une conduction saltatoire."
+  },
+  {
+   "id": "e08",
+   "scene": "q4",
+   "text": "Question quatre : avec un stimulus deux fois plus fort, l'amplitude reste de cent millivolts. C'est la loi du tout ou rien, pour une fibre isolée."
+  },
+  {
+   "id": "e09",
+   "scene": "outro",
+   "text": "Demain à sept heures, on passe à l'université, avec l'ensemble des nombres rationnels. Abonne-toi pour ne rien rater !"
+  }
+ ]
+}

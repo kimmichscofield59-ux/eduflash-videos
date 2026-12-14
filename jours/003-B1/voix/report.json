@@ -1,0 +1,209 @@
+[
+ {
+  "id": "c01",
+  "whisper": "potentiel de repos, potentiel d 'action, influx nerveux. Au bac, beaucoup d 'élèves mélangent tout et perdent des points faciles.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 5.62,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c02",
+  "whisper": "Aujourd 'hui, on découvre le neurone, puis comment on est et se propage le message nerveux.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 4.31,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c03",
+  "whisper": "Le tissu nerveux est formé de neurones. Chaque neurone a un corps cellulaire, des dendrites et un long prolongement. L 'axone",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.1,
+  "dur": 5.37,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c04",
+  "whisper": "Les axones sont regroupés en fibres, et les fibres forment les nerfs. Beaucoup d 'axones sont entourés d 'une gaine de myéline.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.09,
+  "dur": 5.31,
+  "tail_energy_ratio": 0.003
+ },
+ {
+  "id": "c05",
+  "whisper": "Au repos, l 'intérieur de la fibre est négatif par rapport à l 'extérieur. C 'est le potentiel de repos environ moins 70 mV.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 6.85,
+  "tail_energy_ratio": 0.003
+ },
+ {
+  "id": "c06",
+  "whisper": "Il vient d 'une répartition inégale d 'ésion. Plus de potassium à l 'intérieur, plus de sodium à l 'extérieur grâce à la pompe sodium -potassium.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 7.29,
+  "tail_energy_ratio": 0.002
+ },
+ {
+  "id": "c07",
+  "whisper": "Si on stimule la fibre assez fort, un potentiel d 'action apparaît, une brève inversion de la polarité qui dure environ 2 millisecondes.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.09,
+  "dur": 6.59,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c08",
+  "whisper": "D 'abord, la dépolarisation. Les canaux à sodium s 'ouvrent, le sodium entre et le potentiel monte jusqu 'à environ plus 30 millivolts.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 6.91,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c09",
+  "whisper": "puis la repolarisation, le potassium sort, enfin une courte hyperpolarisation avant le retour au repos.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 5.52,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c10",
+  "whisper": "Retient la loi du tout ou rien. Sous le seuil, aucun potentiel d 'action. Au -dessus du seuil, il a toujours la même amplitude.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.1,
+  "dur": 5.72,
+  "tail_energy_ratio": 0.007
+ },
+ {
+  "id": "c11",
+  "whisper": "Alors, comment coder un stimulus plus fort Par la fréquence. Plus le stimulus est intense, plus les potentiels d 'action sont nombreux.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.14,
+  "dur": 6.29,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c12",
+  "whisper": "Le message se propage le long de l 'axone. Sur une fibre sans mieline, il avance de proche en proche, lentement.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.09,
+  "dur": 5.04,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c13",
+  "whisper": "Sur une fibre myélinisée, il saute d 'un nœud de renvier au suivant. C 'est la conduction saltatoire beaucoup plus rapide.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.07,
+  "dur": 5.66,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c14",
+  "whisper": "Ce soir à 19h, on applique tout ça sur un exercice corrigé type back. Abonne -toi pour ne pas le rater",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.14,
+  "dur": 5.32,
+  "tail_energy_ratio": 0.005
+ },
+ {
+  "id": "e01",
+  "whisper": "Cet exercice sur le message nerveux tombe presque chaque année au bac, et beaucoup bloquent dès la question 1.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 5.15,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e02",
+  "whisper": "On stimule un axon isolé. Une électrode R1 placée à 2 cm enregistre le potentiel d 'action 2 millisecondes après la stimulation.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.1,
+  "dur": 7.37,
+  "tail_energy_ratio": 0.002
+ },
+ {
+  "id": "e03",
+  "whisper": "Une électrode R2 placée à 6 cm l 'enregistre 4 millisecondes après. Le potentiel passe de moins 70 à plus 30 millivolts.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.08,
+  "dur": 7.5,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e04",
+  "whisper": "Question 1, l 'amplitude de moins 70 à plus 30 mV elle vaut 100 mV.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 4.66,
+  "tail_energy_ratio": 0.017
+ },
+ {
+  "id": "e05",
+  "whisper": "Question 2, la vitesse. Entre R1 et R2, le message parcourt 4 cm en 2 millisecondes.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.15,
+  "dur": 5.43,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e06",
+  "whisper": "Donc V égal 0 ,04 m divisé par 0 ,002 secondes, 20 m par seconde.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.15,
+  "dur": 6.44,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e07",
+  "whisper": "Question 3. 20 mètres par seconde, c 'est rapide. La Xone est donc sans doute myélinisée avec une conduction saltatoire.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 6.07,
+  "tail_energy_ratio": 0.002
+ },
+ {
+  "id": "e08",
+  "whisper": "Question 4. Avec un stimulus deux fois plus fort, l 'amplitude reste de 100 mV. C 'est la loi du tout ou rien pour une fibre isolée.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.14,
+  "dur": 7.41,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e09",
+  "whisper": "Demain à 7h, on passe à l 'université, avec l 'ensemble des nombres rationnels. Abonne -toi pour ne rien rater",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.07,
+  "dur": 5.11,
+  "tail_energy_ratio": 0.008
+ }
+]

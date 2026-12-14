@@ -285,8 +285,8 @@ const Graph: React.FC<P> = ({ sc, t, L }) => {
           {/* axes */}
           <line x1={X(vw.xmin)} x2={X(vw.xmin) + (X(vw.xmax) - X(vw.xmin)) * axP} y1={Y(0)} y2={Y(0)} stroke={C.dim} strokeWidth={3} />
           <line x1={X(0)} x2={X(0)} y1={Y(vw.ymin)} y2={Y(vw.ymin) - (Y(vw.ymin) - Y(vw.ymax)) * axP} stroke={C.dim} strokeWidth={3} />
-          <text x={X(vw.xmax) - 26} y={Y(0) - 14} fill={C.dim} fontSize={30} fontStyle="italic" opacity={axP}>x</text>
-          <text x={X(0) + 14} y={Y(vw.ymax) + 34} fill={C.dim} fontSize={30} fontStyle="italic" opacity={axP}>y</text>
+          <text x={X(vw.xmax) - 14} y={Y(0) - 14} fill={C.dim} fontSize={30} fontStyle="italic" opacity={axP} textAnchor="end">{sc.xlabel || 'x'}</text>
+          <text x={X(0) + 14} y={Y(vw.ymax) + 34} fill={C.dim} fontSize={30} fontStyle="italic" opacity={axP}>{sc.ylabel || 'y'}</text>
           {sc.curves.map((c: any, i: number) => {
             const prog = Easing.inOut(Easing.cubic)(lin(t, c.at, c.draw || 2));
             if (prog <= 0) return null;
