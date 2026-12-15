@@ -1,0 +1,387 @@
+{
+ "kicker": "UNIVERSITÉ · 1re ANNÉE · ANALYSE 1 · AN 1.1",
+ "cours": {
+  "parts": [
+   {
+    "label": "Accroche",
+    "scenes": [
+     "hook",
+     "title"
+    ]
+   },
+   {
+    "label": "Définition",
+    "scenes": [
+     "def"
+    ]
+   },
+   {
+    "label": "Écriture décimale",
+    "scenes": [
+     "decimal"
+    ]
+   },
+   {
+    "label": "La méthode",
+    "scenes": [
+     "methode"
+    ]
+   },
+   {
+    "label": "√2 irrationnel",
+    "scenes": [
+     "racine"
+    ]
+   },
+   {
+    "label": "À suivre",
+    "scenes": [
+     "outro"
+    ]
+   }
+  ],
+  "vertical": [
+   "c01",
+   "c02",
+   "c03",
+   "c06",
+   "c07",
+   "c08",
+   "c09",
+   "c10",
+   "c14"
+  ],
+  "scenes": [
+   {
+    "id": "hook",
+    "type": "hook",
+    "items": [
+     {
+      "tex": "0{,}999\\ldots",
+      "at": "c01:0",
+      "x": -0.2,
+      "y": -0.28,
+      "rot": -8
+     },
+     {
+      "tex": "=1\\ ?",
+      "at": "c01:égal",
+      "x": 0.22,
+      "y": -0.08,
+      "rot": 7,
+      "color": "cyan"
+     },
+     {
+      "text": "TU RÉPONDS NON ?",
+      "at": "c01:Beaucoup",
+      "y": 0.12,
+      "shake": true,
+      "color": "pink"
+     },
+     {
+      "text": "ERREUR CLASSIQUE !",
+      "at": "c01:non",
+      "y": 0.27,
+      "shake": true
+     }
+    ]
+   },
+   {
+    "id": "title",
+    "type": "title",
+    "at": "c02",
+    "kicker": "UNIVERSITÉ · 1re ANNÉE · ANALYSE 1",
+    "title": "L'ensemble ℚ des nombres rationnels",
+    "subtitle": "Définition, écriture décimale, √2 irrationnel"
+   },
+   {
+    "id": "def",
+    "type": "cards",
+    "heading": "Qu'est-ce qu'un rationnel ?",
+    "at": "c03",
+    "cols": 4,
+    "items": [
+     {
+      "title": "p ∈ ℤ, q ∈ ℕ*",
+      "tex": "\\dfrac{p}{q}",
+      "at": "c03:quotient"
+     },
+     {
+      "title": "Exemple",
+      "tex": "\\dfrac{1}{2}",
+      "at": "c04:demi"
+     },
+     {
+      "title": "Exemple",
+      "tex": "-\\dfrac{7}{3}",
+      "at": "c04:moins"
+     },
+     {
+      "title": "Entier",
+      "tex": "5=\\dfrac{5}{1}",
+      "at": "c04:cinq"
+     }
+    ],
+    "stamp": {
+     "text": "ℕ ⊂ ℤ ⊂ ℚ",
+     "at": "c04:inclus"
+    }
+   },
+   {
+    "id": "decimal",
+    "type": "statement",
+    "heading": "L'écriture décimale",
+    "at": "c05",
+    "lines": [
+     {
+      "tex": "\\dfrac{1}{4}=0{,}25\\quad\\text{(finie)}",
+      "at": "c05:0"
+     },
+     {
+      "tex": "\\dfrac{1}{3}=0{,}333\\ldots\\quad\\text{(périodique)}",
+      "at": "c06:tiers"
+     },
+     {
+      "tex": "x\\in\\mathbb{Q}\\iff",
+      "at": "c07:rationnel"
+     },
+     {
+      "text": "écriture décimale finie, ou périodique à partir d'un certain rang",
+      "at": "c07:finie",
+      "small": true
+     }
+    ]
+   },
+   {
+    "id": "methode",
+    "type": "steps",
+    "heading": "Méthode : décimal périodique → fraction",
+    "at": "c08",
+    "steps": [
+     {
+      "tex": "x=0{,}121212\\ldots",
+      "at": "c08:x"
+     },
+     {
+      "tex": "100x=12{,}1212\\ldots",
+      "at": "c08:cent"
+     },
+     {
+      "tex": "100x-x=12\\ \\Rightarrow\\ 99x=12",
+      "at": "c08:soustrait"
+     },
+     {
+      "tex": "x=\\dfrac{12}{99}=\\dfrac{4}{33}",
+      "at": "c09:douze",
+      "box": true
+     },
+     {
+      "tex": "0{,}999\\ldots:\\ 9x=9\\ \\Rightarrow\\ x=1",
+      "at": "c10:dix",
+      "box": true
+     }
+    ]
+   },
+   {
+    "id": "racine",
+    "type": "steps",
+    "heading": "√2 n'est pas rationnel",
+    "at": "c11",
+    "steps": [
+     {
+      "tex": "\\sqrt{2}=\\dfrac{p}{q}\\ \\text{irréductible}",
+      "at": "c11:supposons"
+     },
+     {
+      "tex": "p^2=2q^2\\ \\Rightarrow\\ p\\ \\text{pair}",
+      "at": "c12:0"
+     },
+     {
+      "tex": "p=2k\\ \\Rightarrow\\ 4k^2=2q^2",
+      "at": "c12:écrit"
+     },
+     {
+      "tex": "q^2=2k^2\\ \\Rightarrow\\ q\\ \\text{pair}",
+      "at": "c13:0"
+     },
+     {
+      "tex": "\\text{Contradiction : }\\sqrt{2}\\notin\\mathbb{Q}",
+      "at": "c13:Contradiction",
+      "box": true
+     }
+    ]
+   },
+   {
+    "id": "outro",
+    "type": "outro",
+    "at": "c14",
+    "next": "CE SOIR · 19 h 00",
+    "nextTitle": "Exercice corrigé type examen",
+    "nextSub": "Les nombres rationnels",
+    "subscribeAt": "c14:Abonne"
+   }
+  ]
+ },
+ "exercice": {
+  "parts": [
+   {
+    "label": "Accroche",
+    "scenes": [
+     "hook"
+    ]
+   },
+   {
+    "label": "Énoncé",
+    "scenes": [
+     "enonce"
+    ]
+   },
+   {
+    "label": "Question 1",
+    "scenes": [
+     "q1"
+    ]
+   },
+   {
+    "label": "Question 2",
+    "scenes": [
+     "q2"
+    ]
+   },
+   {
+    "label": "À suivre",
+    "scenes": [
+     "outro"
+    ]
+   }
+  ],
+  "vertical": [
+   "e01",
+   "e02",
+   "e04",
+   "e05",
+   "e09"
+  ],
+  "scenes": [
+   {
+    "id": "hook",
+    "type": "hook",
+    "items": [
+     {
+      "text": "EXAMEN 1re ANNÉE",
+      "at": "e01:0",
+      "y": -0.22
+     },
+     {
+      "text": "PRESQUE À CHAQUE FOIS…",
+      "at": "e01:presque",
+      "y": 0.0,
+      "shake": true
+     },
+     {
+      "text": "BLOQUÉ À LA Q1 ?",
+      "at": "e01:beaucoup",
+      "y": 0.22,
+      "shake": true,
+      "color": "pink"
+     }
+    ],
+    "counter": {
+     "from": 1,
+     "to": 1,
+     "prefix": "Question ",
+     "at": "e01:question"
+    }
+   },
+   {
+    "id": "enonce",
+    "type": "statement",
+    "heading": "Énoncé",
+    "at": "e02",
+    "lines": [
+     {
+      "text": "Q1 · Écrire en fraction irréductible :",
+      "at": "e02:0",
+      "small": true
+     },
+     {
+      "tex": "x=1{,}2\\,45\\,45\\,45\\ldots",
+      "at": "e02:x"
+     },
+     {
+      "text": "Q2 · Montrer que :",
+      "at": "e03:0",
+      "small": true
+     },
+     {
+      "tex": "\\sqrt{3}\\notin\\mathbb{Q}",
+      "at": "e03:racine"
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "type": "steps",
+    "heading": "Question 1 · la fraction",
+    "at": "e04",
+    "steps": [
+     {
+      "tex": "1000x=1245{,}4545\\ldots",
+      "at": "e04:Mille"
+     },
+     {
+      "tex": "10x=12{,}4545\\ldots",
+      "at": "e04:dix"
+     },
+     {
+      "tex": "1000x-10x=990x=1233",
+      "at": "e05:soustrait"
+     },
+     {
+      "tex": "x=\\dfrac{1233}{990}=\\dfrac{137}{110}",
+      "at": "e05:Donc",
+      "box": true
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "type": "steps",
+    "heading": "Question 2 · √3 irrationnel",
+    "at": "e06",
+    "steps": [
+     {
+      "tex": "\\sqrt{3}=\\dfrac{p}{q}\\ \\Rightarrow\\ p^2=3q^2",
+      "at": "e06:Par"
+     },
+     {
+      "tex": "p=3k+1\\ \\text{ou}\\ 3k+2\\Rightarrow 3\\nmid p^2",
+      "at": "e07:0"
+     },
+     {
+      "tex": "\\text{Donc } p=3k",
+      "at": "e07:Donc"
+     },
+     {
+      "tex": "9k^2=3q^2\\ \\Rightarrow\\ q^2=3k^2",
+      "at": "e08:0"
+     },
+     {
+      "tex": "\\text{Contradiction : }\\sqrt{3}\\notin\\mathbb{Q}",
+      "at": "e08:Contradiction",
+      "box": true
+     }
+    ]
+   },
+   {
+    "id": "outro",
+    "type": "outro",
+    "at": "e09",
+    "next": "DEMAIN · 7 h 00",
+    "nextTitle": "Notions de logique",
+    "nextSub": "Algèbre 1 · Université, 1re année",
+    "subscribeAt": "e09:Abonne"
+   }
+  ]
+ }
+}

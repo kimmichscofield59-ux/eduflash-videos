@@ -1,0 +1,209 @@
+[
+ {
+  "id": "c01",
+  "whisper": "0 ,999 à l 'infini est -ce que c 'est égal à 1 beaucoup d 'étudiants répandent non et se trompent",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.14,
+  "dur": 5.39,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c02",
+  "whisper": "Aujourd 'hui, en analysant, on étudie l 'ensemble Q des nombres rationnels.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.1,
+  "dur": 3.6,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c03",
+  "whisper": "Un nombre rationnel est un quotient P sur Q, où P est un entier relatif, et Q un entier naturel non nul.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.13,
+  "dur": 6.25,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c04",
+  "whisper": "Par exemple, moins 7 tiers, ou même 5 qui s 'écrit 5 sur 1. Et n est inclus dans z, lui -même inclus dans q.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 6.83,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c05",
+  "whisper": "Un carvaux 0 ,25. Son écriture décimale est finie.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.13,
+  "dur": 3.49,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c06",
+  "whisper": "mais un tiers vaut 0 ,333 à l 'infini. L 'écriture est infinie et périodique.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 5.09,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c07",
+  "whisper": "Le résultat clé, un réel est rationnel si et seulement si son écriture décimale est finie ou périodique à partir d 'un certain rang.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 7.21,
+  "tail_energy_ratio": 0.004
+ },
+ {
+  "id": "c08",
+  "whisper": "La méthode x égale 0 ,121212, alors 100x égale 12 ,1212, en soustrait 99x égale 12.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.11,
+  "dur": 8.13,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c09",
+  "whisper": "donc x égale 12 sur 99, soit 4 sur 33.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.08,
+  "dur": 3.81,
+  "tail_energy_ratio": 0.005
+ },
+ {
+  "id": "c10",
+  "whisper": "Même méthode pour 0 ,999, 10x -x égal 9, donc x égal 1. Eh oui, c 'est exactement 1.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.09,
+  "dur": 6.91,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c11",
+  "whisper": "Mais racine de 2 n 'est pas rationnelle. Par l 'absurde, supposons racine de 2 égal p sur q, une fraction irréductible.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.1,
+  "dur": 5.79,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "c12",
+  "whisper": "Alors p² égale de q². p² éper donc p éper. On écrit p égale de k.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.1,
+  "dur": 5.46,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "c13",
+  "whisper": "il vient q² égale de k², donc q épaire lui aussi. Contradiction, la fraction était irréductible.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.08,
+  "dur": 5.6,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "c14",
+  "whisper": "Ce soir à 19h, un exercice corrigé type Examen sur les rationnels Abonne -toi pour ne pas le rater",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.14,
+  "dur": 5.7,
+  "tail_energy_ratio": 0.002
+ },
+ {
+  "id": "e01",
+  "whisper": "Cet exercice tombe presque à chaque examen de première année et beaucoup bloquent dès la question 1.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.09,
+  "dur": 4.74,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e02",
+  "whisper": "Question 1, écrire x égale 1 ,2 suivi de 45 répétés à l 'infini, sous forme de fractions irréductibles.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 6.26,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e03",
+  "whisper": "Question 2, montrer que racine de 3 n 'est pas un nombre rationnel.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.12,
+  "dur": 3.3,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "e04",
+  "whisper": "Question 1, 1000x égale 1245, 45, 45 et 10x égale 12, 45, 45.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.13,
+  "dur": 8.58,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "e05",
+  "whisper": "Les parties infinies sont les mêmes. En soustrait, 980 g10x égale 1233, donc x égale 137 sur 110.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.1,
+  "dur": 8.56,
+  "tail_energy_ratio": 0.012
+ },
+ {
+  "id": "e06",
+  "whisper": "Question 2. Par l 'absurde, racine de 3 égale p sur q irréductible, alors p² égale 3q².",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.14,
+  "dur": 5.68,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e07",
+  "whisper": "Si p n 'était pas multiple de 3, p s 'écrirait 3k plus 1 ou 3k plus 2, et p² ne serait pas multiple de 3, donc p égale 3k.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.13,
+  "dur": 8.48,
+  "tail_energy_ratio": 0.0
+ },
+ {
+  "id": "e08",
+  "whisper": "Alors q² égale 3k², et q est aussi multiple de 3. Contradiction, racine de 3 est irrationnelle.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.09,
+  "dur": 5.72,
+  "tail_energy_ratio": 0.001
+ },
+ {
+  "id": "e09",
+  "whisper": "Demain à 7h, algèbre 1, les notions de logique. Abonne -toi pour ne rien rater.",
+  "inserted": [],
+  "cut_inserted": [],
+  "longest_silence": 0.15,
+  "dur": 3.87,
+  "tail_energy_ratio": 0.001
+ }
+]

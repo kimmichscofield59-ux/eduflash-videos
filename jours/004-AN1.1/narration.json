@@ -1,0 +1,133 @@
+{
+ "day": 4,
+ "date": "2026-12-16",
+ "code": "AN 1.1",
+ "chapter": "L'ensemble des nombres rationnels Q (Les nombres réels)",
+ "serie": "Univ",
+ "voice": {
+  "service": "ElevenLabs",
+  "voice_id": "TGAegA0zNRi8I6nUdq3i",
+  "name": "Adam - Instructor",
+  "model_id": "eleven_multilingual_v2",
+  "flow_id": "VDnXW3hrJepQUcA85eZf"
+ },
+ "cours": [
+  {
+   "id": "c01",
+   "scene": "hook",
+   "text": "Zéro virgule neuf neuf neuf, à l'infini : est-ce que c'est égal à un ? Beaucoup d'étudiants répondent non, et se trompent."
+  },
+  {
+   "id": "c02",
+   "scene": "title",
+   "text": "Aujourd'hui, en Analyse un, on étudie l'ensemble Q des nombres rationnels."
+  },
+  {
+   "id": "c03",
+   "scene": "def",
+   "text": "Un nombre rationnel est un quotient p sur q, où p est un entier relatif, et q un entier naturel non nul."
+  },
+  {
+   "id": "c04",
+   "scene": "def",
+   "text": "Par exemple, un demi, moins sept tiers, ou même cinq, qui s'écrit cinq sur un. Et N est inclus dans Z, lui-même inclus dans Q."
+  },
+  {
+   "id": "c05",
+   "scene": "decimal",
+   "text": "Un quart vaut zéro virgule vingt-cinq : son écriture décimale est finie."
+  },
+  {
+   "id": "c06",
+   "scene": "decimal",
+   "text": "Mais un tiers vaut zéro virgule trois trois trois, à l'infini : l'écriture est infinie, et périodique."
+  },
+  {
+   "id": "c07",
+   "scene": "decimal",
+   "text": "Le résultat clé : un réel est rationnel si et seulement si son écriture décimale est finie, ou périodique à partir d'un certain rang."
+  },
+  {
+   "id": "c08",
+   "scene": "methode",
+   "text": "La méthode : x égale zéro virgule douze douze douze. Alors cent x égale douze virgule douze douze. On soustrait : quatre-vingt-dix-neuf x égale douze."
+  },
+  {
+   "id": "c09",
+   "scene": "methode",
+   "text": "Donc x égale douze sur quatre-vingt-dix-neuf, soit quatre sur trente-trois."
+  },
+  {
+   "id": "c10",
+   "scene": "methode",
+   "text": "Même méthode pour zéro virgule neuf neuf neuf : dix x moins x égale neuf, donc x égale un. Eh oui, c'est exactement un !"
+  },
+  {
+   "id": "c11",
+   "scene": "racine",
+   "text": "Mais racine de deux n'est pas rationnel. Par l'absurde, supposons racine de deux égale p sur q, une fraction irréductible."
+  },
+  {
+   "id": "c12",
+   "scene": "racine",
+   "text": "Alors p carré égale deux q carré : p carré est pair, donc p est pair. On écrit p égale deux k."
+  },
+  {
+   "id": "c13",
+   "scene": "racine",
+   "text": "Il vient q carré égale deux k carré, donc q est pair lui aussi. Contradiction : la fraction était irréductible !"
+  },
+  {
+   "id": "c14",
+   "scene": "outro",
+   "text": "Ce soir à dix-neuf heures, un exercice corrigé type examen sur les rationnels. Abonne-toi pour ne pas le rater !"
+  }
+ ],
+ "exercice": [
+  {
+   "id": "e01",
+   "scene": "hook",
+   "text": "Cet exercice tombe presque à chaque examen de première année, et beaucoup bloquent dès la question un."
+  },
+  {
+   "id": "e02",
+   "scene": "enonce",
+   "text": "Question un : écrire x égale un virgule deux, suivi de quarante-cinq répété à l'infini, sous forme de fraction irréductible."
+  },
+  {
+   "id": "e03",
+   "scene": "enonce",
+   "text": "Question deux : montrer que racine de trois n'est pas un nombre rationnel."
+  },
+  {
+   "id": "e04",
+   "scene": "q1",
+   "text": "Question un. Mille x égale mille deux cent quarante-cinq virgule quarante-cinq quarante-cinq, et dix x égale douze virgule quarante-cinq quarante-cinq."
+  },
+  {
+   "id": "e05",
+   "scene": "q1",
+   "text": "Les parties infinies sont les mêmes. On soustrait : neuf cent quatre-vingt-dix x égale mille deux cent trente-trois. Donc x égale cent trente-sept sur cent dix."
+  },
+  {
+   "id": "e06",
+   "scene": "q2",
+   "text": "Question deux. Par l'absurde, racine de trois égale p sur q, irréductible. Alors p carré égale trois q carré."
+  },
+  {
+   "id": "e07",
+   "scene": "q2",
+   "text": "Si p n'était pas multiple de trois, p s'écrirait trois k plus un, ou trois k plus deux, et p carré ne serait pas multiple de trois. Donc p égale trois k."
+  },
+  {
+   "id": "e08",
+   "scene": "q2",
+   "text": "Alors q carré égale trois k carré, et q est aussi multiple de trois. Contradiction : racine de trois est irrationnel."
+  },
+  {
+   "id": "e09",
+   "scene": "outro",
+   "text": "Demain à sept heures, Algèbre un : les notions de logique. Abonne-toi pour ne rien rater !"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "cours-h": {
+  "duration": 81.07,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Définition",
+    "start": 9.17
+   },
+   {
+    "label": "Écriture décimale",
+    "start": 22.49
+   },
+   {
+    "label": "La méthode",
+    "start": 38.64
+   },
+   {
+    "label": "√2 irrationnel",
+    "start": 57.85
+   },
+   {
+    "label": "À suivre",
+    "start": 75.06
+   }
+  ]
+ },
+ "cours-v": {
+  "duration": 53.3,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Définition",
+    "start": 9.17
+   },
+   {
+    "label": "Écriture décimale",
+    "start": 15.54
+   },
+   {
+    "label": "La méthode",
+    "start": 28.08
+   },
+   {
+    "label": "À suivre",
+    "start": 47.29
+   }
+  ]
+ },
+ "exercice-h": {
+  "duration": 56.4,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Énoncé",
+    "start": 4.8
+   },
+   {
+    "label": "Question 1",
+    "start": 14.6
+   },
+   {
+    "label": "Question 2",
+    "start": 31.98
+   },
+   {
+    "label": "À suivre",
+    "start": 52.22
+   }
+  ]
+ },
+ "exercice-v": {
+  "duration": 32.74,
+  "chapters": [
+   {
+    "label": "Accroche",
+    "start": 0
+   },
+   {
+    "label": "Énoncé",
+    "start": 4.8
+   },
+   {
+    "label": "Question 1",
+    "start": 11.18
+   },
+   {
+    "label": "À suivre",
+    "start": 28.56
+   }
+  ]
+ }
+}

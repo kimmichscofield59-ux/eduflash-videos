@@ -97,3 +97,34 @@ Suivi jour par jour de la production et de la programmation (heure de Conakry, G
   3. Contrôle visuel : en 9:16, les étiquettes « −70 mV » / « +30 mV » de l'accroche se chevauchaient, et les étapes trop longues débordaient ; corrigé (positions en quinconce, textes raccourcis) avant rendu.
 - **Améliorations du modèle (poussées)** : scène `graph` : étiquettes d'axes configurables (`xlabel`, `ylabel`, ex. « t (ms) », « V (mV) ») — utile hors maths (biologie, physique).
 - **Leçons** : 3 lots de ≤ 8 appels ElevenLabs espacés de ~30 s : aucun refus « per-minute limit ». En 9:16, garder les textes KaTeX `\text{}` sous ~30 caractères. Les fonctions par morceaux (`a if x<… else b`) marchent dans `fn` pour tracer une courbe de potentiel d'action. Le dépôt démarre en HEAD détaché : pousser avec `git push origin HEAD:main` (et non `main`, branche locale en retard).
+
+## Jour 004 — mercredi 16 décembre 2026 — AN 1.1 · L'ensemble des nombres rationnels Q (Université, 1re année)
+
+- **Exécution** : mardi 15/12/2026 vers 12 h 01 – 12 h 40 (Conakry).
+- **Statut** : ✅ **programmé** dans Metricool (6 publications, statut PENDING, relues en Africa/Conakry : 07:00 et 19:00).
+- **Dossier** : `jours/004-AN1.1/` (`narration.json`, `video.json`, `voix/*.timings.json`, `voix/report.json`, `voix/el_sessions.txt`, `build_summary.json`).
+- **Voix** : **ElevenLabs** (Fish Audio toujours à 524 crédits). « Adam - Instructor », `voice_id` `TGAegA0zNRi8I6nUdq3i`, `eleven_multilingual_v2`, `generations_count` = 1, flow `VDnXW3hrJepQUcA85eZf`. 23 phrases, 1 appel par phrase, aucune régénération, aucun refus « per-minute limit » (lots de 8, 8, 7 espacés de ~30 s).
+- **Crédits** : ElevenLabs 2 598 caractères utilisés → reste **1 253 / 10 000** (remise à zéro le 12/01/2027). Fish Audio : **524**.
+- **Vidéos** : cours 16:9 1 min 21 s (37,6 Mo) · cours 9:16 53 s (24,6 Mo) · exercice 16:9 56 s (26,5 Mo) · exercice 9:16 33 s (15,9 Mo). ffprobe : 1920×1080 / 1080×1920, 30 i/s, h264 + aac ; aucun silence > 0,5 s (silencedetect −45 dB).
+- **Contenu** (d'après Exo7, Analyse, ch. 1) : définition de ℚ (p/q, p ∈ ℤ, q ∈ ℕ*), ℕ ⊂ ℤ ⊂ ℚ ; écriture décimale finie (1/4 = 0,25) ou périodique (1/3 = 0,333…) ⇔ rationnel ; méthode 0,1212… → 99x = 12 → 4/33 ; 0,999… = 1 ; √2 irrationnel (absurde, parité).
+- **Exercice** : x = 1,2454545… → 1000x − 10x = 990x = 1233 → x = 1233/990 = 137/110 (vérifié numériquement) ; √3 ∉ ℚ (p = 3k+1 ou 3k+2 ⇒ p² ≡ 1 mod 3, donc p = 3k, puis q² = 3k², contradiction). Vérifié.
+- **Hébergement** : branche orpheline `media-jour-004`, vérifiée `curl -sIL` (HTTP 200, tailles identiques) :
+  - https://raw.githubusercontent.com/kimmichscofield59-ux/eduflash-videos/media-jour-004/jour-004-cours-16x9.mp4
+  - https://raw.githubusercontent.com/kimmichscofield59-ux/eduflash-videos/media-jour-004/jour-004-cours-9x16.mp4
+  - https://raw.githubusercontent.com/kimmichscofield59-ux/eduflash-videos/media-jour-004/jour-004-exercice-16x9.mp4
+  - https://raw.githubusercontent.com/kimmichscofield59-ux/eduflash-videos/media-jour-004/jour-004-exercice-9x16.mp4
+- **Metricool** (marque 8189322, 16/12/2026, Africa/Conakry) :
+  - 07:00 cours · YouTube (id 469374112) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=-4935870746927347888
+  - 07:00 cours · TikTok (id 469374173) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=-8131831527859925513
+  - 07:00 cours · Facebook Reel (id 469374217) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=-8232816964674434497
+  - 19:00 exercice · YouTube (id 469374366) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=-4769031030562992821
+  - 19:00 exercice · TikTok (id 469374415) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=1540023385886836533
+  - 19:00 exercice · Facebook Reel (id 469374460) https://app.metricool.com/planner/calendar?blogId=8189322&openWithPostUuid=-4513233206445191339
+- **Branches media** : aucune de plus de 7 jours (001 à 003 gardées ; `media-jour-001` sera supprimable à partir du 21/12).
+- **Problèmes** :
+  1. ⛔ **Crédits épuisés pour la suite** : ElevenLabs 1 253 caractères + Fish Audio 524 crédits, alors qu'une journée demande ≈ 2 600 au minimum. **Le jour 005 (AL 1.1 Notions de logique, jeudi 17/12) ne pourra pas être produit** sans recharge Fish Audio (https://fish.audio/go-premium/) ou ElevenLabs payant (ou attendre la remise à zéro ElevenLabs du 12/01/2027).
+  2. Durées encore sous la cible (cours 1 min 21, exercice 56 s) pour tenir dans le quota gratuit.
+  3. Contrôle visuel : l'accroche « ERREUR CLASSIQUE ! » apparaissait sur le dernier mot et restait en plein effet de zoom (texte hors cadre) à la fin de la scène ; déclenchée plus tôt (« non ») et corrigée avant rendu.
+  4. Whisper n'entend pas « un demi » au début de c04 (vérifié par transcription d'un extrait : présent dans l'audio nettoyé) ; « neuf cent quatre-vingt-dix » transcrit « 980 g10 » sans invite, correct avec invite de contexte.
+  5. `README.md` contenait « Terminale Guinée » : retiré (règle « public international »).
+- **Leçons** : un élément d'accroche calé sur le **dernier mot** d'une phrase est encore en animation d'entrée quand la scène se termine : caler les textes « qui claquent » au moins ~1 s avant la fin de la scène. `git push` d'une branche orpheline peut afficher « push negotiation failed » mais réussir : vérifier avec `curl -sIL`.

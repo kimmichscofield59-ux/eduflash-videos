@@ -1,2 +1,2 @@
 # eduflash-videos
-EduFlash : production quotidienne de vidéos éducatives (Terminale Guinée, Université 1re année)
+EduFlash : production quotidienne de vidéos éducatives (Terminale, Université 1re année)
