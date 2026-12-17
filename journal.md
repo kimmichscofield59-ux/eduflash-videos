@@ -128,3 +128,20 @@ Suivi jour par jour de la production et de la programmation (heure de Conakry, G
   4. Whisper n'entend pas « un demi » au début de c04 (vérifié par transcription d'un extrait : présent dans l'audio nettoyé) ; « neuf cent quatre-vingt-dix » transcrit « 980 g10 » sans invite, correct avec invite de contexte.
   5. `README.md` contenait « Terminale Guinée » : retiré (règle « public international »).
 - **Leçons** : un élément d'accroche calé sur le **dernier mot** d'une phrase est encore en animation d'entrée quand la scène se termine : caler les textes « qui claquent » au moins ~1 s avant la fin de la scène. `git push` d'une branche orpheline peut afficher « push negotiation failed » mais réussir : vérifier avec `curl -sIL`.
+
+## Changement de rythme (décision du propriétaire, 15/12/2026)
+
+- **Publication uniquement le vendredi, le samedi et le dimanche** (7 h cours, 19 h exercice, heure de Conakry). La tâche tourne le jeudi, le vendredi et le samedi vers 12 h.
+- Le numéro « Jour » du tableau devient le **numéro d'épisode** ; la colonne Date du tableau est obsolète.
+- **Épisode 4 (AN 1.1) déplacé au vendredi 18/12/2026** : relu dans Metricool le 17/12 (6 publications PENDING, 07:00 et 19:00, nouveaux ids 470006295, 470006322, 470006354, 470006373, 470006402, 470006434 ; créées le 15/12 à 19 h 12).
+- Suite prévue : 5 (AL 1.1) sam 19/12, 6 (M2) dim 20/12, 7 (PC2) ven 25/12, etc.
+
+## Épisode 005 — samedi 19 décembre 2026 — AL 1.1 · Notions de logique (Université, 1re année) — ⛔ NON programmé
+
+- **Exécution** : jeudi 17/12/2026 vers 12 h 08 (Conakry).
+- **Date cible** : samedi 19/12/2026 (vendredi 18/12 déjà pris par l'épisode 4).
+- **Statut** : ⛔ **rien produit, rien programmé**, faute de crédits voix.
+- **Crédits** : Fish Audio **524** (forfait gratuit, inchangé) ; ElevenLabs **1 253 / 10 000** caractères restants (8 747 utilisés, remise à zéro le **12/01/2027**). Une journée demande ≈ 2 600 au minimum (≈ 3 000 à 4 000 pour les durées visées). Aucun des deux services ne suffit, et la consigne interdit de mélanger les deux voix dans une même journée.
+- **Branches media** : aucune à supprimer (`media-jour-001`, publiée le 13/12, devient supprimable à partir du 21/12 ; `media-jour-004` à garder jusqu'au 25/12 au moins, publication déplacée au 18/12).
+- **Conséquence** : l'exercice de l'épisode 4 (ven 18/12, 19 h) annonce « Demain à 7 h : Algèbre 1, les notions de logique ». Si les crédits sont rechargés avant l'exécution du vendredi 18/12 (≈ 12 h), cette exécution produira l'épisode 5 pour le samedi 19/12 et l'annonce restera vraie.
+- **Action du propriétaire** : recharger Fish Audio (https://fish.audio/go-premium/) ou passer ElevenLabs à une offre payante.
